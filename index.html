@@ -1,0 +1,1122 @@
+<!doctype html><html lang="zh-Hant"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="從 AI 基礎原理到系統設計，依 6 個階段、31 章比較 OpenAI、Claude、Grok 與 Gemini 的官方教材。"><title>AI 核心能力學習路徑｜四品牌官方教材與章節對照</title><style>
+*{box-sizing:border-box}body{margin:0;background:#f7f7f1;color:#192f34;font:16px/1.75 -apple-system,BlinkMacSystemFont,"PingFang TC","Microsoft JhengHei",sans-serif;overflow-wrap:anywhere}main{max-width:800px;margin:auto;padding:36px clamp(16px,4vw,32px) 64px}
+h1,h2,h3,h4,p{margin:0}h1{font-size:clamp(24px,5vw,37px);letter-spacing:.01em;line-height:1.35}h1 small{font-weight:500;font-size:.61em;color:#426362;margin-top:6px}
+small{display:block;font-size:14px;line-height:1.5;font-weight:400;color:#516469}summary{display:flex;align-items:center;gap:12px;cursor:pointer;list-style:none;line-height:1.45;min-height:48px;user-select:none}summary::-webkit-details-marker{display:none}summary:after{content:"";margin:0 6px 4px auto;flex:none;width:8px;height:8px;border-right:2px solid #41736e;border-bottom:2px solid #41736e;transform:rotate(45deg)}details[open]>summary:after{transform:rotate(225deg);margin-bottom:-4px}
+.stats{font-size:14px;margin:18px 0;color:#3b645f;letter-spacing:.04em}nav{display:flex;gap:16px;align-items:center;margin-bottom:12px;color:#506065;font-size:14px;flex-wrap:wrap}button{font:inherit;color:#006b62;border:1px solid #a4bdba;cursor:pointer;border-radius:7px;background:transparent;padding:8px 12px;min-height:44px}nav[hidden]{display:none}
+.stage{border-top:1px solid #c3d1cc}.stage>summary{padding:17px 0}.stage[open]>summary{color:#006b62}h2{font-size:19px}em{font-style:normal;font-weight:600;letter-spacing:.04em;font-size:14px;color:#006b62;white-space:nowrap}
+.chapter{margin-bottom:10px;border-radius:10px;background:white;border:1px solid #e0e6e1}.chapter>summary{padding:14px}h3{font-size:17px}h3 small,h4 small{margin-top:4px}.inside{padding:0 15px 12px}.priority{padding:12px 14px;background:#edf5f0;border-left:3px solid #5b907e;margin:0 0 12px}.priority strong{display:block;color:#155d50}a{color:#006d74;text-underline-offset:4px}p{margin-bottom:10px}.brand{border-top:1px solid #e0e6e1}.brand>summary{padding:13px 0}h4{font-size:16px}.brand p strong{display:block;font-size:15px;color:#304f50}.brand p{margin-bottom:15px}.intro{margin:10px 0 14px}.intro>summary{color:#006b62;font-weight:600}.intro p{margin:8px 0 15px}.end{border-bottom:1px solid #c3d1cc}summary:hover,button:hover{color:#00726a}summary:focus-visible{outline:2px solid #00726a}
+@media(max-width:450px){main{padding-top:24px}summary{gap:9px}h2{font-size:17px}.stats{font-size:13px}.inside{padding:0 12px 9px}.chapter>summary{padding:12px}.priority{padding:10px}.brand p{line-height:1.7}}
+</style><main><details open id="root"><summary><h1>AI 核心能力學習路徑<small>四品牌官方教材與章節對照</small></h1></summary>
+<div class="stats">6 個階段　／　31 章　／　124 則教材對照</div>
+<nav hidden><button id="expand">全部展開</button><button id="closeAll">全部收合</button></nav>
+<details class="intro"><summary>使用方式與官方學習入口</summary>
+<p>這是 《AI 核心能力學習路徑》 的跨品牌教材補充，保留六個階段及 31 個章節。每章對應 OpenAI、Anthropic Claude、xAI Grok、Google Gemini 四組教材，共 124 個品牌章節條目。每個條目均提供官方文章或課程連結，以及相同的五項學習問題。</p>
+<p><strong>使用方式：</strong> 每章先閱讀「優先教材與原因」，再選擇其他品牌比較實作。四品牌的產品指南、研究文章與完整課程不是同一種類，標以「相關教材」時代表內容只涵蓋該主題的一部分。第 5 項「已解決／未解決」指目前工具或方法已能處理的問題及其尚存限制，不代表任何技術能完全解決問題。推薦依據為教材適配性、可遷移性及你目前的專案需求，而非模型能力排名。</p>
+<p><strong>官方學習入口：</strong> <a href="https://developers.openai.com/api/docs" target="_blank" rel="noopener noreferrer">OpenAI Developers</a>｜<a href="https://academy.claude.com/courses" target="_blank" rel="noopener noreferrer">Claude Academy</a>｜<a href="https://docs.grok.com/build/agents-window/learn" target="_blank" rel="noopener noreferrer">Grok Build — Learn</a>｜<a href="https://aistudio.google.com/docs" target="_blank" rel="noopener noreferrer">Gemini API</a>｜<a href="https://adk.dev/" target="_blank" rel="noopener noreferrer">Google ADK</a>。教材核對日期：2026-12-27；部分 API、產品功能、模型與課程會更新。</p>
+</details>
+<details class="stage"><summary><em>第一階段</em><h2>AI 基礎原理</h2></summary>
+<details class="chapter"><summary><em>1.1</em><h3>大型語言模型<small>（LLM）</small></h3></summary><div class="inside">
+<p class="priority"><strong>優先教材與原因：</strong> Gemini — Introduction to Large Language Models：最完整地交代機率預測、自注意力和模型架構；Grok 輔助建立使用者心智模型。</p>
+<details class="brand"><summary><h4>OpenAI<small>Key concepts</small></h4></summary>
+<p><a href="https://developers.openai.com/api/docs/concepts" target="_blank" rel="noopener noreferrer">閱讀官方教材</a></p>
+<p><strong>1. 這個在談些什麼？</strong> 相關入門教材：介紹文字生成模型、嵌入與詞元，偏向應用概念而非訓練原理。</p>
+<p><strong>2. 大綱與主旨：</strong> 文字生成模型、提示詞、Embeddings、Token 及基本使用途徑。</p>
+<p><strong>3. 目的／要解決的問題：</strong> 理解模型能力與應用的關係，而非將聊天介面等同模型。</p>
+<p><strong>4. 與我的關係：</strong> 建立使用 ChatGPT 與 Codex 的共同語彙。</p>
+<p><strong>5. 已解決／未解決：</strong> 已有：已能透過標準介面使用模型。仍有：不完整揭露底層架構與訓練資料。</p>
+</details>
+<details class="brand"><summary><h4>Claude（Anthropic）<small>AI capabilities and limitations</small></h4></summary>
+<p><a href="https://academy.claude.com/zh-TW/courses/ai-capabilities-and-limitations" target="_blank" rel="noopener noreferrer">閱讀官方教材</a></p>
+<p><strong>1. 這個在談些什麼？</strong> 以 AI 素養角度介紹模型如何學習及其能力限制。</p>
+<p><strong>2. 大綱與主旨：</strong> 訓練、模型知識、工作記憶、錯誤診斷。</p>
+<p><strong>3. 目的／要解決的問題：</strong> 建立合理期待，避免把模型當成人類或百科全書。</p>
+<p><strong>4. 與我的關係：</strong> 判斷 AI 是否適合企業研究及 SOP 撰寫。</p>
+<p><strong>5. 已解決／未解決：</strong> 已有：能描述模型學習與生成的基本行為。仍有：仍不能保證如人類般理解或準確回答。</p>
+</details>
+<details class="brand"><summary><h4>Grok（xAI）<small>How AI models work</small></h4></summary>
+<p><a href="https://docs.grok.com/build/agents-window/learn/how-ai-models-work" target="_blank" rel="noopener noreferrer">閱讀官方教材</a></p>
+<p><strong>1. 這個在談些什麼？</strong> 區分機率式 AI 與確定式程式，解釋輸入與訓練資料如何影響生成。</p>
+<p><strong>2. 大綱與主旨：</strong> 機率、下一詞元、提示、重複請求差異。</p>
+<p><strong>3. 目的／要解決的問題：</strong> 避免誤認同一指令必定產生相同答案。</p>
+<p><strong>4. 與我的關係：</strong> 理解為何 Codex 執行相同 SOP 指令可能有差異。</p>
+<p><strong>5. 已解決／未解決：</strong> 已有：可建立可靠性預期並設計驗證。仍有：不能消除輸出的隨機性與錯誤。</p>
+</details>
+<details class="brand"><summary><h4>Gemini（Google）<small>Introduction to Large Language Models</small></h4></summary>
+<p><a href="https://developers.google.com/machine-learning/crash-course/llm?hl=zh-tw" target="_blank" rel="noopener noreferrer">閱讀官方教材</a></p>
+<p><strong>1. 這個在談些什麼？</strong> 以技術基礎講解語言模型的機率預測與建構方式。</p>
+<p><strong>2. 大綱與主旨：</strong> 詞元、參數、上下文、Transformer、自注意力、模型限制。</p>
+<p><strong>3. 目的／要解決的問題：</strong> 從機器學習原理理解生成，而非只學產品操作。</p>
+<p><strong>4. 與我的關係：</strong> 符合你重視長期可遷移知識的目標。</p>
+<p><strong>5. 已解決／未解決：</strong> 已有：可解釋常見 LLM 運作機制。仍有：未揭露各家商用模型的完整訓練細節。</p>
+</details>
+</div></details>
+<details class="chapter"><summary><em>1.2</em><h3>詞元<small>（Token）</small></h3></summary><div class="inside">
+<p class="priority"><strong>優先教材與原因：</strong> Gemini — Token counting：適合量化輸入；Grok — Tokens and pricing：適合先學計價概念。</p>
+<details class="brand"><summary><h4>OpenAI<small>Counting tokens</small></h4></summary>
+<p><a href="https://developers.openai.com/api/docs/guides/token-counting" target="_blank" rel="noopener noreferrer">閱讀官方教材</a></p>
+<p><strong>1. 這個在談些什麼？</strong> 介紹如何計算請求的詞元量。</p>
+<p><strong>2. 大綱與主旨：</strong> 輸入計數、模型請求、用量估算、限制。</p>
+<p><strong>3. 目的／要解決的問題：</strong> 在送出前衡量上下文大小。</p>
+<p><strong>4. 與我的關係：</strong> 估算長文件給 Codex 或 API 處理的負擔。</p>
+<p><strong>5. 已解決／未解決：</strong> 已有：可預先計量輸入。仍有：實際輸出及推理用量仍有不確定性。</p>
+</details>
+<details class="brand"><summary><h4>Claude（Anthropic）<small>Token counting</small></h4></summary>
+<p><a href="https://platform.claude.com/docs/en/build-with-claude/token-counting" target="_blank" rel="noopener noreferrer">閱讀官方教材</a></p>
+<p><strong>1. 這個在談些什麼？</strong> 介紹 Claude 的詞元計數介面。</p>
+<p><strong>2. 大綱與主旨：</strong> 訊息、工具描述、圖片與文件、計數請求。</p>
+<p><strong>3. 目的／要解決的問題：</strong> 降低請求超過容量及費用預算的風險。</p>
+<p><strong>4. 與我的關係：</strong> 比較 SOP 圖文原稿與純文字版本的資源用量。</p>
+<p><strong>5. 已解決／未解決：</strong> 已有：可取得輸入估算。仍有：完整任務的總成本尚需執行量測。</p>
+</details>
+<details class="brand"><summary><h4>Grok（xAI）<small>Tokens and pricing</small></h4></summary>
+<p><a href="https://docs.grok.com/build/agents-window/learn/tokens-pricing" target="_blank" rel="noopener noreferrer">閱讀官方教材</a></p>
+<p><strong>1. 這個在談些什麼？</strong> 說明模型把文字切成詞元及如何按詞元計量。</p>
+<p><strong>2. 大綱與主旨：</strong> 輸入與輸出、TPS、價格、不同模型用量。</p>
+<p><strong>3. 目的／要解決的問題：</strong> 建立使用費用與生成速度的概念。</p>
+<p><strong>4. 與我的關係：</strong> 知道長對話、短提示及輸出長度如何影響資源。</p>
+<p><strong>5. 已解決／未解決：</strong> 已有：可掌握計價與速度單位。仍有：詞元多寡不等於答案品質。</p>
+</details>
+<details class="brand"><summary><h4>Gemini（Google）<small>Understand and count tokens</small></h4></summary>
+<p><a href="https://aistudio.google.com/docs/tokens" target="_blank" rel="noopener noreferrer">閱讀官方教材</a></p>
+<p><strong>1. 這個在談些什麼？</strong> 教導 Gemini API 如何計算文字和多模態內容的詞元。</p>
+<p><strong>2. 大綱與主旨：</strong> 計數方法、輸入內容、媒體、使用量回傳。</p>
+<p><strong>3. 目的／要解決的問題：</strong> 量化不同類型資料的處理負擔。</p>
+<p><strong>4. 與我的關係：</strong> 評估 Podcast 音訊、文件與文字輸入的成本。</p>
+<p><strong>5. 已解決／未解決：</strong> 已有：可計量特定模型輸入和實際使用量。仍有：不同模型的計數不能直接視為等價。</p>
+</details>
+</div></details>
+<details class="chapter"><summary><em>1.3</em><h3>上下文視窗<small>（Context Window）</small></h3></summary><div class="inside">
+<p class="priority"><strong>優先教材與原因：</strong> Claude — Context windows：概念、上下文累積與壓縮較完整，適合當主教材。</p>
+<details class="brand"><summary><h4>OpenAI<small>Conversation state</small></h4></summary>
+<p><a href="https://developers.openai.com/api/docs/guides/conversation-state" target="_blank" rel="noopener noreferrer">閱讀官方教材</a></p>
+<p><strong>1. 這個在談些什麼？</strong> 介紹如何在多輪 API 互動保留對話狀態。</p>
+<p><strong>2. 大綱與主旨：</strong> 訊息串接、前次回應、會話狀態、上下文管理。</p>
+<p><strong>3. 目的／要解決的問題：</strong> 解決每輪呼叫缺乏先前資訊的問題。</p>
+<p><strong>4. 與我的關係：</strong> 設計中斷後可以繼續的個人 AI 專案。</p>
+<p><strong>5. 已解決／未解決：</strong> 已有：可延續多輪對話。仍有：不保證每段歷史都被正確利用。</p>
+</details>
+<details class="brand"><summary><h4>Claude（Anthropic）<small>Context windows</small></h4></summary>
+<p><a href="https://platform.claude.com/docs/en/build-with-claude/context-windows" target="_blank" rel="noopener noreferrer">閱讀官方教材</a></p>
+<p><strong>1. 這個在談些什麼？</strong> 解釋模型可參考的上下文，以及長對話如何消耗容量。</p>
+<p><strong>2. 大綱與主旨：</strong> 容量、思考內容、工具結果、長程工作與壓縮。</p>
+<p><strong>3. 目的／要解決的問題：</strong> 避免將上下文視窗當作永久記憶。</p>
+<p><strong>4. 與我的關係：</strong> 改善長篇 SOP 專案忘記規則的問題。</p>
+<p><strong>5. 已解決／未解決：</strong> 已有：能管理容量與長對話。仍有：模型可能忽略視窗內細節。</p>
+</details>
+<details class="brand"><summary><h4>Grok（xAI）<small>Context</small></h4></summary>
+<p><a href="https://docs.grok.com/build/agents-window/learn/context" target="_blank" rel="noopener noreferrer">閱讀官方教材</a></p>
+<p><strong>1. 這個在談些什麼？</strong> 從程式碼與工作記憶角度教導管理輸入、對話和相關資訊。</p>
+<p><strong>2. 大綱與主旨：</strong> 系統提示、使用者提示、程式碼、歷史、上下文限制。</p>
+<p><strong>3. 目的／要解決的問題：</strong> 讓模型持有適合任務的資訊，而非只改寫提示詞。</p>
+<p><strong>4. 與我的關係：</strong> 理解何時給 Codex 原始檔與規格，何時開新對話。</p>
+<p><strong>5. 已解決／未解決：</strong> 已有：可組織與補充上下文。仍有：仍需選擇哪些資訊值得保留。</p>
+</details>
+<details class="brand"><summary><h4>Gemini（Google）<small>Long context</small></h4></summary>
+<p><a href="https://aistudio.google.com/docs/long-context" target="_blank" rel="noopener noreferrer">閱讀官方教材</a></p>
+<p><strong>1. 這個在談些什麼？</strong> 介紹 Gemini 長上下文處理及整合大量資料的做法。</p>
+<p><strong>2. 大綱與主旨：</strong> 長文本、文件、上下文容量、提問策略。</p>
+<p><strong>3. 目的／要解決的問題：</strong> 減少切分長文件造成的資訊流失。</p>
+<p><strong>4. 與我的關係：</strong> 閱讀長篇英文原文書或整合多份資料。</p>
+<p><strong>5. 已解決／未解決：</strong> 已有：可一次提供大量內容。仍有：長文件不保證逐字理解與完整檢索。</p>
+</details>
+</div></details>
+<details class="chapter"><summary><em>1.4</em><h3>推理<small>（Reasoning）</small></h3></summary><div class="inside">
+<p class="priority"><strong>優先教材與原因：</strong> OpenAI — Reasoning models：清楚介紹適用情境與推理資源選擇；其餘三家比較不同設定。</p>
+<details class="brand"><summary><h4>OpenAI<small>Reasoning models</small></h4></summary>
+<p><a href="https://developers.openai.com/api/docs/guides/reasoning" target="_blank" rel="noopener noreferrer">閱讀官方教材</a></p>
+<p><strong>1. 這個在談些什麼？</strong> 介紹內部推理模型如何處理複雜多步問題。</p>
+<p><strong>2. 大綱與主旨：</strong> 推理強度、推理詞元、模型選擇、工具任務。</p>
+<p><strong>3. 目的／要解決的問題：</strong> 在難度與成本間選擇適當推理設定。</p>
+<p><strong>4. 與我的關係：</strong> 企業比較、程式除錯時判斷何時投入更多推理。</p>
+<p><strong>5. 已解決／未解決：</strong> 已有：可調整推理資源與適配模型。仍有：更多推理不保證正確。</p>
+</details>
+<details class="brand"><summary><h4>Claude（Anthropic）<small>Thinking</small></h4></summary>
+<p><a href="https://platform.claude.com/docs/en/build-with-claude/thinking" target="_blank" rel="noopener noreferrer">閱讀官方教材</a></p>
+<p><strong>1. 這個在談些什麼？</strong> 介紹 Claude 思考功能及其設定。</p>
+<p><strong>2. 大綱與主旨：</strong> Thinking、effort、複雜任務、成本與回應。</p>
+<p><strong>3. 目的／要解決的問題：</strong> 依難度分配模型思考資源。</p>
+<p><strong>4. 與我的關係：</strong> 測試深度分析與日常問題是否需要相同設定。</p>
+<p><strong>5. 已解決／未解決：</strong> 已有：可控制部分模型的思考深度。仍有：未提供可驗證的內部推理全貌。</p>
+</details>
+<details class="brand"><summary><h4>Grok（xAI）<small>Reasoning</small></h4></summary>
+<p><a href="https://docs.grok.com/developers/model-capabilities/text/reasoning" target="_blank" rel="noopener noreferrer">閱讀官方教材</a></p>
+<p><strong>1. 這個在談些什麼？</strong> 介紹 Grok 推理功能與可配置的推理資源。</p>
+<p><strong>2. 大綱與主旨：</strong> 推理設定、模型行為、請求方式、使用量。</p>
+<p><strong>3. 目的／要解決的問題：</strong> 讓複雜分析或程式任務選用適當推理配置。</p>
+<p><strong>4. 與我的關係：</strong> 比較同一支程式在不同推理設定的成功率。</p>
+<p><strong>5. 已解決／未解決：</strong> 已有：可設定並量測推理工作。仍有：推理越深仍可能錯誤或超出預算。</p>
+</details>
+<details class="brand"><summary><h4>Gemini（Google）<small>Thinking</small></h4></summary>
+<p><a href="https://aistudio.google.com/docs/thinking" target="_blank" rel="noopener noreferrer">閱讀官方教材</a></p>
+<p><strong>1. 這個在談些什麼？</strong> 說明 Gemini 的 Thinking 功能及模型設定差異。</p>
+<p><strong>2. 大綱與主旨：</strong> 思考層級或預算、推理輸出、模型相容性、用量。</p>
+<p><strong>3. 目的／要解決的問題：</strong> 控制不同難度的推理工作。</p>
+<p><strong>4. 與我的關係：</strong> 建立自己的模型推理比較測試。</p>
+<p><strong>5. 已解決／未解決：</strong> 已有：有可配置的推理機制。仍有：效益隨題型及模型版本改變。</p>
+</details>
+</div></details>
+<details class="chapter"><summary><em>1.5</em><h3>AI 幻覺<small>（Hallucination）</small></h3></summary><div class="inside">
+<p class="priority"><strong>優先教材與原因：</strong> Grok — Hallucinations：直接解釋程式設計幻覺並提供辨識例子；Claude 第一階段課程補充一般限制。</p>
+<details class="brand"><summary><h4>OpenAI<small>Optimizing LLM Accuracy</small></h4></summary>
+<p><a href="https://developers.openai.com/api/docs/guides/optimizing-llm-accuracy" target="_blank" rel="noopener noreferrer">閱讀官方教材</a></p>
+<p><strong>1. 這個在談些什麼？</strong> 介紹提高語言模型準確度的策略。</p>
+<p><strong>2. 大綱與主旨：</strong> 基準測試、上下文、提示改進、評估。</p>
+<p><strong>3. 目的／要解決的問題：</strong> 降低產出不符合事實或需求的機率。</p>
+<p><strong>4. 與我的關係：</strong> 建立財務資料、SOP 與論文摘要的查證流程。</p>
+<p><strong>5. 已解決／未解決：</strong> 已有：可透過代表性測試改善準確度。仍有：不能完全根除事實錯誤。</p>
+</details>
+<details class="brand"><summary><h4>Claude（Anthropic）<small>AI capabilities and limitations</small></h4></summary>
+<p><a href="https://academy.claude.com/zh-TW/courses/ai-capabilities-and-limitations" target="_blank" rel="noopener noreferrer">閱讀官方教材</a></p>
+<p><strong>1. 這個在談些什麼？</strong> 介紹能力邊界、錯誤及其原因。</p>
+<p><strong>2. 大綱與主旨：</strong> 知識限制、錯誤類型、不確定性、診斷。</p>
+<p><strong>3. 目的／要解決的問題：</strong> 學會辨識可信度而不只看文字流暢程度。</p>
+<p><strong>4. 與我的關係：</strong> 避免誤信技術資訊及投資研究的虛構來源。</p>
+<p><strong>5. 已解決／未解決：</strong> 已有：可建立辨別及查證習慣。仍有：仍須外部資料驗證。</p>
+</details>
+<details class="brand"><summary><h4>Grok（xAI）<small>Hallucinations</small></h4></summary>
+<p><a href="https://docs.grok.com/build/agents-window/learn/hallucination-limitations" target="_blank" rel="noopener noreferrer">閱讀官方教材</a></p>
+<p><strong>1. 這個在談些什麼？</strong> 以不存在的 API 等案例講解生成式模型為何可能編造資訊。</p>
+<p><strong>2. 大綱與主旨：</strong> 下一詞元預測、知識截止、程式幻覺、查閱文件及測試。</p>
+<p><strong>3. 目的／要解決的問題：</strong> 降低使用 AI 產生不存在的方法或套件的風險。</p>
+<p><strong>4. 與我的關係：</strong> 直接適用你的 Podcast 播放器及網站開發。</p>
+<p><strong>5. 已解決／未解決：</strong> 已有：可辨識並測試常見錯誤。仍有：有些錯誤仍難以察覺。</p>
+</details>
+<details class="brand"><summary><h4>Gemini（Google）<small>Google Search</small></h4></summary>
+<p><a href="https://aistudio.google.com/docs/google-search" target="_blank" rel="noopener noreferrer">閱讀官方教材</a></p>
+<p><strong>1. 這個在談些什麼？</strong> 教導利用 Google Search 提供外部資料依據與來源。</p>
+<p><strong>2. 大綱與主旨：</strong> Grounding、搜尋、來源資訊、輸出引用。</p>
+<p><strong>3. 目的／要解決的問題：</strong> 改善缺少即時或事實背景的回答。</p>
+<p><strong>4. 與我的關係：</strong> 查詢最新 AI 文件與企業資訊時保留來源。</p>
+<p><strong>5. 已解決／未解決：</strong> 已有：可用搜尋降低缺乏知識造成的錯誤。仍有：搜尋來源品質及解讀仍須確認。</p>
+</details>
+</div></details>
+</details>
+<details class="stage"><summary><em>第二階段</em><h2>模型能力與限制</h2></summary>
+<details class="chapter"><summary><em>2.1</em><h3>模型選擇<small>（Model Selection）</small></h3></summary><div class="inside">
+<p class="priority"><strong>優先教材與原因：</strong> OpenAI — Model selection：先學任務與成本的權衡，再用其他品牌的選型指南比較自己的工作案例。</p>
+<details class="brand"><summary><h4>OpenAI<small>Model selection</small></h4></summary>
+<p><a href="https://developers.openai.com/api/docs/guides/model-selection" target="_blank" rel="noopener noreferrer">閱讀官方教材</a></p>
+<p><strong>1. 這個在談些什麼？</strong> 介紹如何依任務選擇模型。</p>
+<p><strong>2. 大綱與主旨：</strong> 能力、成本、速度、任務類型及測試。</p>
+<p><strong>3. 目的／要解決的問題：</strong> 避免所有工作使用最高成本模型。</p>
+<p><strong>4. 與我的關係：</strong> 為 Codex 任務選擇適合的模型。</p>
+<p><strong>5. 已解決／未解決：</strong> 已有：提供選型框架。仍有：最佳選擇仍要用實際任務測試。</p>
+</details>
+<details class="brand"><summary><h4>Claude（Anthropic）<small>Choosing the right model</small></h4></summary>
+<p><a href="https://platform.claude.com/docs/en/about-claude/models/choosing-a-model" target="_blank" rel="noopener noreferrer">閱讀官方教材</a></p>
+<p><strong>1. 這個在談些什麼？</strong> 解釋如何選擇 Claude 模型系列及評估升級。</p>
+<p><strong>2. 大綱與主旨：</strong> 工作量、能力、速度、成本、實測與多模型策略。</p>
+<p><strong>3. 目的／要解決的問題：</strong> 選出符合品質要求的模型組合。</p>
+<p><strong>4. 與我的關係：</strong> 比較 SOP 撰寫與複雜企業分析需要的能力。</p>
+<p><strong>5. 已解決／未解決：</strong> 已有：有清楚模型定位及測試方法。仍有：不同使用案例仍需自行量測。</p>
+</details>
+<details class="brand"><summary><h4>Grok（xAI）<small>Models</small></h4></summary>
+<p><a href="https://docs.grok.com/developers/models" target="_blank" rel="noopener noreferrer">閱讀官方教材</a></p>
+<p><strong>1. 這個在談些什麼？</strong> 整理 Grok 模型及其功能規格。</p>
+<p><strong>2. 大綱與主旨：</strong> 模型 ID、能力、上下文、模態、定價。</p>
+<p><strong>3. 目的／要解決的問題：</strong> 確認適用模型及介面。</p>
+<p><strong>4. 與我的關係：</strong> 選擇適合即時資料搜尋或程式工作的 Grok 模型。</p>
+<p><strong>5. 已解決／未解決：</strong> 已有：可從規格初步篩選。仍有：不能只靠規格判斷成果品質。</p>
+</details>
+<details class="brand"><summary><h4>Gemini（Google）<small>Choosing a model</small></h4></summary>
+<p><a href="https://aistudio.google.com/docs/choosing-a-model" target="_blank" rel="noopener noreferrer">閱讀官方教材</a></p>
+<p><strong>1. 這個在談些什麼？</strong> 介紹如何在 Gemini 諸模型中選擇。</p>
+<p><strong>2. 大綱與主旨：</strong> 智慧程度、延遲、成本、模態需求、工作量。</p>
+<p><strong>3. 目的／要解決的問題：</strong> 匹配任務和產品設定。</p>
+<p><strong>4. 與我的關係：</strong> 為 Podcast 文件處理與大量分類選擇模型。</p>
+<p><strong>5. 已解決／未解決：</strong> 已有：可依任務比較規格。仍有：實際效率仍隨輸入而變。</p>
+</details>
+</div></details>
+<details class="chapter"><summary><em>2.2</em><h3>基準測試<small>（Benchmark）</small></h3></summary><div class="inside">
+<p class="priority"><strong>優先教材與原因：</strong> 四家並讀：OpenAI GPT-6.2 System Card、Anthropic System Cards、Grok 4.7 發布文與 Gemini Model Card。比較共同測試前先檢查版本及測試條件。</p>
+<details class="brand"><summary><h4>OpenAI<small>GPT-6.2 System Card</small></h4></summary>
+<p><a href="https://deploymentsafety.openai.com/gpt-6-2-astra-sol" target="_blank" rel="noopener noreferrer">閱讀官方教材</a></p>
+<p><strong>1. 這個在談些什麼？</strong> 公布 GPT-6.2 系列模型的能力及安全評估。</p>
+<p><strong>2. 大綱與主旨：</strong> 測試設定、能力結果、安全評估、限制與緩解。</p>
+<p><strong>3. 目的／要解決的問題：</strong> 判斷測試條件下的表現及風險。</p>
+<p><strong>4. 與我的關係：</strong> 像讀企業財報一樣理解模型數字的背景。</p>
+<p><strong>5. 已解決／未解決：</strong> 已有：有公開測試結果。仍有：不能將所有分數直接外推到 Codex 工作。</p>
+</details>
+<details class="brand"><summary><h4>Claude（Anthropic）<small>Model system cards</small></h4></summary>
+<p><a href="https://www.anthropic.com/system-cards" target="_blank" rel="noopener noreferrer">閱讀官方教材</a></p>
+<p><strong>1. 這個在談些什麼？</strong> 提供各 Claude 模型系統卡及部署評估。</p>
+<p><strong>2. 大綱與主旨：</strong> 能力測試、安全、潛在風險、部署決策。</p>
+<p><strong>3. 目的／要解決的問題：</strong> 了解評估範圍及模型已知限制。</p>
+<p><strong>4. 與我的關係：</strong> 比較長程分析任務中的模型風險。</p>
+<p><strong>5. 已解決／未解決：</strong> 已有：公開部分評估及方法。仍有：不同廠商評估條件不一定相同。</p>
+</details>
+<details class="brand"><summary><h4>Grok（xAI）<small>Introducing Grok 4.7</small></h4></summary>
+<p><a href="https://spacexsi.com/news/grok-4-7" target="_blank" rel="noopener noreferrer">閱讀官方教材</a></p>
+<p><strong>1. 這個在談些什麼？</strong> 公布 Grok 新模型的設計定位與表現資料。</p>
+<p><strong>2. 大綱與主旨：</strong> 能力進展、任務類型、模型比較、發布資訊。</p>
+<p><strong>3. 目的／要解決的問題：</strong> 了解廠商如何呈現模型改進。</p>
+<p><strong>4. 與我的關係：</strong> 學會從發布公告辨識真正值得實測的能力。</p>
+<p><strong>5. 已解決／未解決：</strong> 已有：提供公開的比較資訊。仍有：發布資料不等於獨立評測或完整系統卡。</p>
+</details>
+<details class="brand"><summary><h4>Gemini（Google）<small>Gemini 4 Argon Model Card</small></h4></summary>
+<p><a href="https://deepmind.google/models/model-cards/gemini-4-argon/" target="_blank" rel="noopener noreferrer">閱讀官方教材</a></p>
+<p><strong>1. 這個在談些什麼？</strong> 提供特定 Gemini 模型的能力、安全與限制資訊。</p>
+<p><strong>2. 大綱與主旨：</strong> 模型特性、評估、使用情境、緩解措施。</p>
+<p><strong>3. 目的／要解決的問題：</strong> 結合效能與安全評估解讀模型。</p>
+<p><strong>4. 與我的關係：</strong> 幫助比較不同模態、不同任務的測試結果。</p>
+<p><strong>5. 已解決／未解決：</strong> 已有：公開部分特定模型的測試與限制。仍有：不能推論所有 Gemini 型號或真實情境都相同。</p>
+</details>
+</div></details>
+<details class="chapter"><summary><em>2.3</em><h3>多模態<small>（Multimodal）</small></h3></summary><div class="inside">
+<p class="priority"><strong>優先教材與原因：</strong> Gemini — Image understanding，搭配 Video understanding（該品牌小節附連結）：從圖片及影片處理理解多模態；各品牌均需確認特定型號的模態支援。</p>
+<details class="brand"><summary><h4>OpenAI<small>Images and vision</small></h4></summary>
+<p><a href="https://developers.openai.com/api/docs/guides/images-vision" target="_blank" rel="noopener noreferrer">閱讀官方教材</a></p>
+<p><strong>1. 這個在談些什麼？</strong> 介紹將圖片以模型可處理方式傳入請求。</p>
+<p><strong>2. 大綱與主旨：</strong> 影像輸入、解析度、描述、分析、費用與限制。</p>
+<p><strong>3. 目的／要解決的問題：</strong> 將視覺資訊轉為可分析結果。</p>
+<p><strong>4. 與我的關係：</strong> 讀取 SOP 照片、表格截圖與設備說明。</p>
+<p><strong>5. 已解決／未解決：</strong> 已有：能分析圖像及文字。仍有：小字、數值與空間位置仍可能誤判。</p>
+</details>
+<details class="brand"><summary><h4>Claude（Anthropic）<small>Vision</small></h4></summary>
+<p><a href="https://platform.claude.com/docs/en/build-with-claude/vision" target="_blank" rel="noopener noreferrer">閱讀官方教材</a></p>
+<p><strong>1. 這個在談些什麼？</strong> 介紹 Claude 的圖像輸入及視覺分析。</p>
+<p><strong>2. 大綱與主旨：</strong> 圖片格式、尺寸、處理方法、使用限制。</p>
+<p><strong>3. 目的／要解決的問題：</strong> 將文件與圖片資訊用於文字分析。</p>
+<p><strong>4. 與我的關係：</strong> 搭配照片及 DQTI 審查技術文件。</p>
+<p><strong>5. 已解決／未解決：</strong> 已有：可整合文字及圖片。仍有：不能假設模型精確辨識所有細節。</p>
+</details>
+<details class="brand"><summary><h4>Grok（xAI）<small>Image understanding</small></h4></summary>
+<p><a href="https://docs.grok.com/developers/model-capabilities/images/understanding" target="_blank" rel="noopener noreferrer">閱讀官方教材</a></p>
+<p><strong>1. 這個在談些什麼？</strong> 介紹 Grok 圖像理解能力與請求方法。</p>
+<p><strong>2. 大綱與主旨：</strong> 圖片輸入、內容辨識、格式及模型限制。</p>
+<p><strong>3. 目的／要解決的問題：</strong> 讓文字和圖片共同成為問題的依據。</p>
+<p><strong>4. 與我的關係：</strong> 分析現場設備圖片並比較其他模型辨識結果。</p>
+<p><strong>5. 已解決／未解決：</strong> 已有：可讓支援模型理解圖像。仍有：音訊及影片需另確認服務與型號。</p>
+</details>
+<details class="brand"><summary><h4>Gemini（Google）<small>Image understanding</small></h4></summary>
+<p><a href="https://aistudio.google.com/docs/image-understanding" target="_blank" rel="noopener noreferrer">閱讀官方教材</a>；延伸閱讀：<a href="https://aistudio.google.com/docs/video-understanding" target="_blank" rel="noopener noreferrer">Video understanding</a></p>
+<p><strong>1. 這個在談些什麼？</strong> 教導 Gemini 對圖片進行理解及提示。</p>
+<p><strong>2. 大綱與主旨：</strong> 圖片輸入、圖像辨識任務、媒體解析度與限制；延伸閱讀 Video understanding 了解影片片段及時間戳記。</p>
+<p><strong>3. 目的／要解決的問題：</strong> 用非文字資料解決分析問題。</p>
+<p><strong>4. 與我的關係：</strong> 支援 SOP 照片以及影音知識整理。</p>
+<p><strong>5. 已解決／未解決：</strong> 已有：可分析多種媒體的特定模型。仍有：視覺理解仍可能失真且不能取代人工檢查。</p>
+</details>
+</div></details>
+<details class="chapter"><summary><em>2.4</em><h3>模型成本<small>（Model Cost）</small></h3></summary><div class="inside">
+<p class="priority"><strong>優先教材與原因：</strong> Grok — Pricing 或 OpenAI — Pricing：比對輸入輸出、快取、工具計價，再換算成每件成功任務的成本。</p>
+<details class="brand"><summary><h4>OpenAI<small>Pricing</small></h4></summary>
+<p><a href="https://developers.openai.com/api/docs/pricing" target="_blank" rel="noopener noreferrer">閱讀官方教材</a></p>
+<p><strong>1. 這個在談些什麼？</strong> 列出 OpenAI API 模型、工具等計價方式。</p>
+<p><strong>2. 大綱與主旨：</strong> 輸入、輸出、快取、工具、批次與服務費用。</p>
+<p><strong>3. 目的／要解決的問題：</strong> 計算開發及運作預算。</p>
+<p><strong>4. 與我的關係：</strong> 理解 API 專案費用；不要等同 ChatGPT 訂閱額度。</p>
+<p><strong>5. 已解決／未解決：</strong> 已有：可依使用量計算基本費用。仍有：複雜代理任務總用量仍不確定。</p>
+</details>
+<details class="brand"><summary><h4>Claude（Anthropic）<small>Pricing</small></h4></summary>
+<p><a href="https://platform.claude.com/docs/en/about-claude/pricing" target="_blank" rel="noopener noreferrer">閱讀官方教材</a></p>
+<p><strong>1. 這個在談些什麼？</strong> 說明 Claude 的模型及多種功能計價。</p>
+<p><strong>2. 大綱與主旨：</strong> 每詞元價格、快取、批次、工具與模式。</p>
+<p><strong>3. 目的／要解決的問題：</strong> 估算工作量及模型切換的經濟效益。</p>
+<p><strong>4. 與我的關係：</strong> 為批量翻譯及文件整理比較不同方案。</p>
+<p><strong>5. 已解決／未解決：</strong> 已有：價格結構公開。仍有：實際費用依模型、用量及服務而變。</p>
+</details>
+<details class="brand"><summary><h4>Grok（xAI）<small>Pricing</small></h4></summary>
+<p><a href="https://docs.grok.com/developers/pricing" target="_blank" rel="noopener noreferrer">閱讀官方教材</a></p>
+<p><strong>1. 這個在談些什麼？</strong> 列出 Grok 模型、媒體、工具等費率。</p>
+<p><strong>2. 大綱與主旨：</strong> 輸入與輸出、快取、搜尋工具、圖片影音與其他服務。</p>
+<p><strong>3. 目的／要解決的問題：</strong> 估算即時搜尋及工具任務的成本。</p>
+<p><strong>4. 與我的關係：</strong> 評估每次企業新聞研究需支付的總費用。</p>
+<p><strong>5. 已解決／未解決：</strong> 已有：可拆解模型與工具計費。仍有：工具呼叫次數未知時成本仍難預估。</p>
+</details>
+<details class="brand"><summary><h4>Gemini（Google）<small>Pricing</small></h4></summary>
+<p><a href="https://aistudio.google.com/docs/pricing" target="_blank" rel="noopener noreferrer">閱讀官方教材</a></p>
+<p><strong>1. 這個在談些什麼？</strong> 介紹 Gemini API 計價結構、方案及功能成本。</p>
+<p><strong>2. 大綱與主旨：</strong> 模型、詞元、快取、媒體、搜尋及批次。</p>
+<p><strong>3. 目的／要解決的問題：</strong> 規劃文字和多模態工作負擔。</p>
+<p><strong>4. 與我的關係：</strong> 估算 Podcast 和學習網站使用 AI 的營運成本。</p>
+<p><strong>5. 已解決／未解決：</strong> 已有：可依官方費率建立預算表。仍有：服務條件及費率可能更新。</p>
+</details>
+</div></details>
+<details class="chapter"><summary><em>2.5</em><h3>模型效能<small>（Model Performance）</small></h3></summary><div class="inside">
+<p class="priority"><strong>優先教材與原因：</strong> Claude — Choosing the right model：同時考慮速度與能力；搭配 Grok 4.7 指南測試同一輸入在不同配置下的效果。</p>
+<details class="brand"><summary><h4>OpenAI<small>Compare models</small></h4></summary>
+<p><a href="https://developers.openai.com/api/docs/models/compare" target="_blank" rel="noopener noreferrer">閱讀官方教材</a></p>
+<p><strong>1. 這個在談些什麼？</strong> 提供模型規格的並列比較。</p>
+<p><strong>2. 大綱與主旨：</strong> 能力特性、輸入輸出、限制、價格及型號。</p>
+<p><strong>3. 目的／要解決的問題：</strong> 建立可比較的模型候選清單。</p>
+<p><strong>4. 與我的關係：</strong> 替常用工作建立模型選擇表。</p>
+<p><strong>5. 已解決／未解決：</strong> 已有：可快速對照規格。仍有：規格不能代表所有任務的成功率。</p>
+</details>
+<details class="brand"><summary><h4>Claude（Anthropic）<small>Choosing the right model</small></h4></summary>
+<p><a href="https://platform.claude.com/docs/en/about-claude/models/choosing-a-model" target="_blank" rel="noopener noreferrer">閱讀官方教材</a></p>
+<p><strong>1. 這個在談些什麼？</strong> 說明以真實用例測試能力、速度及成本的做法。</p>
+<p><strong>2. 大綱與主旨：</strong> 效能需求、實際資料、升級、測試、多模型分工。</p>
+<p><strong>3. 目的／要解決的問題：</strong> 避免只用最高能力型號取代效能評估。</p>
+<p><strong>4. 與我的關係：</strong> 比較短文摘要與長程企業研究的品質及時間。</p>
+<p><strong>5. 已解決／未解決：</strong> 已有：有實測選型框架。仍有：需自行建立代表性工作資料。</p>
+</details>
+<details class="brand"><summary><h4>Grok（xAI）<small>Grok 4.7</small></h4></summary>
+<p><a href="https://docs.grok.com/developers/grok-4-7" target="_blank" rel="noopener noreferrer">閱讀官方教材</a></p>
+<p><strong>1. 這個在談些什麼？</strong> 介紹 Grok 4.7 的配置、上下文、工具及快取。</p>
+<p><strong>2. 大綱與主旨：</strong> 模型規格、推理強度、工具使用、快取與壓縮。</p>
+<p><strong>3. 目的／要解決的問題：</strong> 設定模型使長程工作的表現更可控。</p>
+<p><strong>4. 與我的關係：</strong> 衡量程式開發與資料搜尋的時間和成本。</p>
+<p><strong>5. 已解決／未解決：</strong> 已有：可調整配置並量測。仍有：較強推理不等同更短延遲。</p>
+</details>
+<details class="brand"><summary><h4>Gemini（Google）<small>Choosing a model</small></h4></summary>
+<p><a href="https://aistudio.google.com/docs/choosing-a-model" target="_blank" rel="noopener noreferrer">閱讀官方教材</a></p>
+<p><strong>1. 這個在談些什麼？</strong> 介紹選擇速度、能力與成本不同的 Gemini 模型。</p>
+<p><strong>2. 大綱與主旨：</strong> 模型定位、任務類型、模態、延遲與成本。</p>
+<p><strong>3. 目的／要解決的問題：</strong> 根據服務要求平衡效能。</p>
+<p><strong>4. 與我的關係：</strong> 挑選快速整理資料和深度研讀所需模型。</p>
+<p><strong>5. 已解決／未解決：</strong> 已有：有選型和規格參照。仍有：真實世界的品質仍需測試。</p>
+</details>
+</div></details>
+<details class="chapter"><summary><em>2.6</em><h3>模型發展方向<small>（Model Development）</small></h3></summary><div class="inside">
+<p class="priority"><strong>優先教材與原因：</strong> 四家發布資料都應追蹤；先看具體發布公告理解定位，再看 release notes 追蹤後續變化。</p>
+<details class="brand"><summary><h4>OpenAI<small>GPT-6.2 Astra 與 Sol 正式登場</small></h4></summary>
+<p><a href="https://openai.com/zh-Hant/index/introducing-gpt-6-2-astra-sol/" target="_blank" rel="noopener noreferrer">閱讀官方教材</a>；延伸閱讀：<a href="https://developers.openai.com/api/docs/guides/latest-model/gpt-6.2-astra" target="_blank" rel="noopener noreferrer">Using GPT-6.2</a></p>
+<p><strong>1. 這個在談些什麼？</strong> 以新模型公告介紹 GPT-6.2 Astra 與 Sol 的工作定位、能力提升和效率。</p>
+<p><strong>2. 大綱與主旨：</strong> 日常工作、專業成果、電腦操作、程式開發、效率、安全和供應。</p>
+<p><strong>3. 目的／要解決的問題：</strong> 理解模型推出原因及何時選擇不同定位。</p>
+<p><strong>4. 與我的關係：</strong> 判斷何時在 Codex 用高能力模型、何時用效率型模型。</p>
+<p><strong>5. 已解決／未解決：</strong> 已有：公布模型定位、測試及部分改進。仍有：訓練資料及模型架構未完整揭露。</p>
+</details>
+<details class="brand"><summary><h4>Claude（Anthropic）<small>Introducing Claude Opus 5.6 and Claude Sonnet 5.6</small></h4></summary>
+<p><a href="https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6?x=1" target="_blank" rel="noopener noreferrer">閱讀官方教材</a>；延伸閱讀：<a href="https://platform.claude.com/docs/en/release-notes/overview" target="_blank" rel="noopener noreferrer">Claude Platform release notes</a></p>
+<p><strong>1. 這個在談些什麼？</strong> 介紹兩款新 Claude 模型的能力改善、定位及使用方式。</p>
+<p><strong>2. 大綱與主旨：</strong> 模型設計方向、視覺與程式、基準測試、使用建議、安全與供應。</p>
+<p><strong>3. 目的／要解決的問題：</strong> 理解不同系列的工作負載定位與開發方向。</p>
+<p><strong>4. 與我的關係：</strong> 判斷高難度專案或大量日常工作應測試哪種模型。</p>
+<p><strong>5. 已解決／未解決：</strong> 已有：可閱讀官方能力及安全測試。仍有：實際專案效果仍需驗證，底層訓練資料未完整公開。</p>
+</details>
+<details class="brand"><summary><h4>Grok（xAI）<small>Introducing Grok 4.7</small></h4></summary>
+<p><a href="https://spacexsi.com/news/grok-4-7" target="_blank" rel="noopener noreferrer">閱讀官方教材</a></p>
+<p><strong>1. 這個在談些什麼？</strong> 以新模型發布文介紹能力發展及定位。</p>
+<p><strong>2. 大綱與主旨：</strong> 使用場景、相較前代的重點、測試與更新。</p>
+<p><strong>3. 目的／要解決的問題：</strong> 從模型推出方向理解產品策略。</p>
+<p><strong>4. 與我的關係：</strong> 判斷哪些即時研究或程式任務值得試用新版本。</p>
+<p><strong>5. 已解決／未解決：</strong> 已有：可得知官方公開的改進。仍有：訓練資料及內部架構不完整公開。</p>
+</details>
+<details class="brand"><summary><h4>Gemini（Google）<small>What&#x27;s new in Gemini Carbon</small></h4></summary>
+<p><a href="https://aistudio.google.com/docs/whats-new-gemini-4-carbon" target="_blank" rel="noopener noreferrer">閱讀官方教材</a></p>
+<p><strong>1. 這個在談些什麼？</strong> 介紹 Gemini Carbon 的長程推理、多模態與開發能力。</p>
+<p><strong>2. 大綱與主旨：</strong> 推理設定、長上下文、工作場景、模型功能、API 遷移。</p>
+<p><strong>3. 目的／要解決的問題：</strong> 了解新模型相較其他系列的用途及設定。</p>
+<p><strong>4. 與我的關係：</strong> 判斷哪些多模態研究與長程程式任務值得試用。</p>
+<p><strong>5. 已解決／未解決：</strong> 已有：可掌握新模型配置與公開定位。仍有：完整訓練設計及真實任務效益仍不確定。</p>
+</details>
+</div></details>
+</details>
+<details class="stage"><summary><em>第三階段</em><h2>人機協作</h2></summary>
+<details class="chapter"><summary><em>3.1</em><h3>提示詞工程<small>（Prompt Engineering）</small></h3></summary><div class="inside">
+<p class="priority"><strong>優先教材與原因：</strong> OpenAI — Prompt engineering：適合建立指令模板及可測試方法；Grok — Working with agents 可補充程式工作實例。</p>
+<details class="brand"><summary><h4>OpenAI<small>Prompt engineering</small></h4></summary>
+<p><a href="https://developers.openai.com/api/docs/guides/prompt-engineering" target="_blank" rel="noopener noreferrer">閱讀官方教材</a></p>
+<p><strong>1. 這個在談些什麼？</strong> 介紹如何設計清楚指令及改善模型輸出。</p>
+<p><strong>2. 大綱與主旨：</strong> 訊息角色、目標、示例、限制、格式、模型差異與迭代。</p>
+<p><strong>3. 目的／要解決的問題：</strong> 使需求與實際成果更一致。</p>
+<p><strong>4. 與我的關係：</strong> 優化 SOP 製作指令與 Codex 開發提示。</p>
+<p><strong>5. 已解決／未解決：</strong> 已有：可透過提示和測試改善成果。仍有：相同指令在不同版本未必等效。</p>
+</details>
+<details class="brand"><summary><h4>Claude（Anthropic）<small>Prompting best practices</small></h4></summary>
+<p><a href="https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices" target="_blank" rel="noopener noreferrer">閱讀官方教材</a></p>
+<p><strong>1. 這個在談些什麼？</strong> 介紹 Claude 模型的提示設計技巧。</p>
+<p><strong>2. 大綱與主旨：</strong> 清楚描述、提供背景、範例、輸出規格與模型特性。</p>
+<p><strong>3. 目的／要解決的問題：</strong> 提高複雜任務的需求遵循程度。</p>
+<p><strong>4. 與我的關係：</strong> 讓 SOP 操作步驟保持一致且可驗證。</p>
+<p><strong>5. 已解決／未解決：</strong> 已有：可提高需求表達清晰度。仍有：提示詞不能保證模型遵守每個細節。</p>
+</details>
+<details class="brand"><summary><h4>Grok（xAI）<small>Working with agents</small></h4></summary>
+<p><a href="https://docs.grok.com/build/agents-window/learn/working-with-agents" target="_blank" rel="noopener noreferrer">閱讀官方教材</a></p>
+<p><strong>1. 這個在談些什麼？</strong> 從 Agent harness 與實際開發提示說明如何協作。</p>
+<p><strong>2. 大綱與主旨：</strong> 指令、工具、模型、具體需求、執行計畫及回饋。</p>
+<p><strong>3. 目的／要解決的問題：</strong> 避免模糊指令造成代理任意實作。</p>
+<p><strong>4. 與我的關係：</strong> 把網站功能、限制、驗收標準說清楚。</p>
+<p><strong>5. 已解決／未解決：</strong> 已有：可減少不必要的重工。仍有：仍須檢查執行成果及專案邊界。</p>
+</details>
+<details class="brand"><summary><h4>Gemini（Google）<small>Prompt engineering</small></h4></summary>
+<p><a href="https://aistudio.google.com/docs/prompting-strategies" target="_blank" rel="noopener noreferrer">閱讀官方教材</a></p>
+<p><strong>1. 這個在談些什麼？</strong> 說明 Gemini 提示詞的設計及迭代策略。</p>
+<p><strong>2. 大綱與主旨：</strong> 明確指令、背景、範例、輸出格式、多模態提示。</p>
+<p><strong>3. 目的／要解決的問題：</strong> 提高輸出符合任務的程度。</p>
+<p><strong>4. 與我的關係：</strong> 整理多種文件或圖片時提供恰當格式。</p>
+<p><strong>5. 已解決／未解決：</strong> 已有：可重複運用提示策略。仍有：不同模型與任務仍需調校。</p>
+</details>
+</div></details>
+<details class="chapter"><summary><em>3.2</em><h3>上下文工程<small>（Context Engineering）</small></h3></summary><div class="inside">
+<p class="priority"><strong>優先教材與原因：</strong> Claude — Effective context engineering：最適合學資訊選擇及長程代理上下文設計；Grok Context 是較易讀的入門。</p>
+<details class="brand"><summary><h4>OpenAI<small>Optimizing LLM Accuracy</small></h4></summary>
+<p><a href="https://developers.openai.com/api/docs/guides/optimizing-llm-accuracy" target="_blank" rel="noopener noreferrer">閱讀官方教材</a></p>
+<p><strong>1. 這個在談些什麼？</strong> 從準確度出發介紹如何給模型相關資料並評估效果。</p>
+<p><strong>2. 大綱與主旨：</strong> 模型限制、上下文、提示與測試。</p>
+<p><strong>3. 目的／要解決的問題：</strong> 解決必要資訊缺失或提示無效的問題。</p>
+<p><strong>4. 與我的關係：</strong> 把產品規格、原始資料與驗收規則供給 Codex。</p>
+<p><strong>5. 已解決／未解決：</strong> 已有：可利用適切資訊提升答案品質。仍有：資訊篩選仍會遺漏或引入雜訊。</p>
+</details>
+<details class="brand"><summary><h4>Claude（Anthropic）<small>Effective context engineering for AI agents</small></h4></summary>
+<p><a href="https://www.anthropic.com/research/effective-context-engineering-for-ai-agents" target="_blank" rel="noopener noreferrer">閱讀官方教材</a></p>
+<p><strong>1. 這個在談些什麼？</strong> 把提示詞設計擴展成整體上下文的選擇、組織與維護。</p>
+<p><strong>2. 大綱與主旨：</strong> 有限注意力、工具說明、檢索、壓縮、筆記及長程工作。</p>
+<p><strong>3. 目的／要解決的問題：</strong> 避免資訊塞得越多越好，提升每個詞元的價值。</p>
+<p><strong>4. 與我的關係：</strong> 設計 Heptabase/Obsidian 與 Codex 的專案資料結構。</p>
+<p><strong>5. 已解決／未解決：</strong> 已有：提供上下文維護的設計原則。仍有：沒有通用完美的檢索或壓縮方式。</p>
+</details>
+<details class="brand"><summary><h4>Grok（xAI）<small>Context</small></h4></summary>
+<p><a href="https://docs.grok.com/build/agents-window/learn/context" target="_blank" rel="noopener noreferrer">閱讀官方教材</a></p>
+<p><strong>1. 這個在談些什麼？</strong> 用工作記憶及程式碼環境解釋如何管理代理上下文。</p>
+<p><strong>2. 大綱與主旨：</strong> 系統提示、使用者提示、檔案、歷史與容量管理。</p>
+<p><strong>3. 目的／要解決的問題：</strong> 讓代理得到足以完成工作的背景。</p>
+<p><strong>4. 與我的關係：</strong> 學會提供 SOP 模板而非每次塞入全專案。</p>
+<p><strong>5. 已解決／未解決：</strong> 已有：可透過檔案及指令補充背景。仍有：上下文取捨仍需判斷。</p>
+</details>
+<details class="brand"><summary><h4>Gemini（Google）<small>Long context</small></h4></summary>
+<p><a href="https://aistudio.google.com/docs/long-context" target="_blank" rel="noopener noreferrer">閱讀官方教材</a></p>
+<p><strong>1. 這個在談些什麼？</strong> 介紹 Gemini 處理大量上下文的策略。</p>
+<p><strong>2. 大綱與主旨：</strong> 長文件、相關資料、容量、長輸入提問。</p>
+<p><strong>3. 目的／要解決的問題：</strong> 減少過度切分資訊造成的脈絡缺失。</p>
+<p><strong>4. 與我的關係：</strong> 研究多份報告時比較整份輸入與摘要輸入。</p>
+<p><strong>5. 已解決／未解決：</strong> 已有：可以利用長上下文整合資料。仍有：長上下文不等於高品質檢索。</p>
+</details>
+</div></details>
+<details class="chapter"><summary><em>3.3</em><h3>任務委派與分解<small>（Task Delegation and Decomposition）</small></h3></summary><div class="inside">
+<p class="priority"><strong>優先教材與原因：</strong> Claude — AI Fluency: Framework and foundations：以人機責任分配為核心，適合非程式任務；Grok Plan Mode 和 ADK 適合後續練習。</p>
+<details class="brand"><summary><h4>OpenAI<small>Agent definitions</small></h4></summary>
+<p><a href="https://developers.openai.com/api/docs/guides/agents/define-agents" target="_blank" rel="noopener noreferrer">閱讀官方教材</a></p>
+<p><strong>1. 這個在談些什麼？</strong> 介紹如何定義代理的角色及工作指令。</p>
+<p><strong>2. 大綱與主旨：</strong> 角色、目標、工具、設定、職責及交接。</p>
+<p><strong>3. 目的／要解決的問題：</strong> 讓任務交給具適當能力的執行者。</p>
+<p><strong>4. 與我的關係：</strong> 把資料蒐集、分析和驗證分成不同步驟。</p>
+<p><strong>5. 已解決／未解決：</strong> 已有：可明確配置代理功能。仍有：最佳分工需要工作實測。</p>
+</details>
+<details class="brand"><summary><h4>Claude（Anthropic）<small>AI Fluency: Framework and foundations</small></h4></summary>
+<p><a href="https://academy.claude.com/zh-TW/courses/ai-fluency-framework-foundations" target="_blank" rel="noopener noreferrer">閱讀官方教材</a></p>
+<p><strong>1. 這個在談些什麼？</strong> 用 AI Fluency 框架描述人類如何有效而負責任地委派及協作。</p>
+<p><strong>2. 大綱與主旨：</strong> Delegation、Description、Discernment、Diligence。</p>
+<p><strong>3. 目的／要解決的問題：</strong> 區分哪些工作交給 AI，哪些需要人類判斷。</p>
+<p><strong>4. 與我的關係：</strong> 適用企業研究、SOP 與日常 AI 學習。</p>
+<p><strong>5. 已解決／未解決：</strong> 已有：有跨工具的協作框架。仍有：人類仍需為成果承擔責任。</p>
+</details>
+<details class="brand"><summary><h4>Grok（xAI）<small>Agents Window plan mode</small></h4></summary>
+<p><a href="https://docs.grok.com/build/agents-window/agent/plan-mode" target="_blank" rel="noopener noreferrer">閱讀官方教材</a></p>
+<p><strong>1. 這個在談些什麼？</strong> 介紹如何讓程式代理在執行前制定計畫。</p>
+<p><strong>2. 大綱與主旨：</strong> 需求釐清、計畫、執行順序、修正及審查。</p>
+<p><strong>3. 目的／要解決的問題：</strong> 減少直接修改造成的架構及需求錯誤。</p>
+<p><strong>4. 與我的關係：</strong> 設計 Podcast 播放器時先確認資料流程及驗收。</p>
+<p><strong>5. 已解決／未解決：</strong> 已有：可先評估計畫並降低重工。仍有：計畫本身仍可能漏掉限制。</p>
+</details>
+<details class="brand"><summary><h4>Gemini（Google）<small>Agent team</small></h4></summary>
+<p><a href="https://adk.dev/tutorials/agent-team/" target="_blank" rel="noopener noreferrer">閱讀官方教材</a></p>
+<p><strong>1. 這個在談些什麼？</strong> 以可執行教學示範將任務分配給多個代理。</p>
+<p><strong>2. 大綱與主旨：</strong> 代理角色、工具、任務分派、交互與測試。</p>
+<p><strong>3. 目的／要解決的問題：</strong> 把複雜任務拆分為可管理的工作。</p>
+<p><strong>4. 與我的關係：</strong> 建立企業分析中各種專業任務的分工。</p>
+<p><strong>5. 已解決／未解決：</strong> 已有：可程式化角色及分工。仍有：不保證最佳任務路由。</p>
+</details>
+</div></details>
+<details class="chapter"><summary><em>3.4</em><h3>成果驗證<small>（Output Evaluation）</small></h3></summary><div class="inside">
+<p class="priority"><strong>優先教材與原因：</strong> Claude — AI Fluency（Discernment）適合建立判斷力；Grok — Reviewing and testing code 結合實作檢查；OpenAI Eval 最適合系統化。</p>
+<details class="brand"><summary><h4>OpenAI<small>Evaluation best practices</small></h4></summary>
+<p><a href="https://developers.openai.com/api/docs/guides/evaluation-best-practices" target="_blank" rel="noopener noreferrer">閱讀官方教材</a></p>
+<p><strong>1. 這個在談些什麼？</strong> 介紹如何以任務測試集及評分標準評估模型。</p>
+<p><strong>2. 大綱與主旨：</strong> 真實用例、成功標準、測試集、人工及自動評分。</p>
+<p><strong>3. 目的／要解決的問題：</strong> 讓成果品質可追蹤而非依感覺判斷。</p>
+<p><strong>4. 與我的關係：</strong> 將 DQTI SOP 品質特徵變成可重複的驗收條件。</p>
+<p><strong>5. 已解決／未解決：</strong> 已有：能建立評估與比較流程。仍有：指標及評分者可能有偏差。</p>
+</details>
+<details class="brand"><summary><h4>Claude（Anthropic）<small>A closer look at discernment</small></h4></summary>
+<p><a href="https://academy.claude.com/courses/ai-fluency-framework-foundations/a-closer-look-at-discernment" target="_blank" rel="noopener noreferrer">閱讀官方教材</a></p>
+<p><strong>1. 這個在談些什麼？</strong> 說明如何辨別 AI 回應的品質與適切性。</p>
+<p><strong>2. 大綱與主旨：</strong> 內容、過程、結果判斷、限制與回饋。</p>
+<p><strong>3. 目的／要解決的問題：</strong> 避免以表面流暢性代替專業審查。</p>
+<p><strong>4. 與我的關係：</strong> 直接套用到材料規格、企業資料及 SOP 審稿。</p>
+<p><strong>5. 已解決／未解決：</strong> 已有：可建立人工審查習慣。仍有：仍依賴人的專業知識與時間。</p>
+</details>
+<details class="brand"><summary><h4>Grok（xAI）<small>Reviewing and testing code</small></h4></summary>
+<p><a href="https://docs.grok.com/build/agents-window/learn/reviewing-testing" target="_blank" rel="noopener noreferrer">閱讀官方教材</a></p>
+<p><strong>1. 這個在談些什麼？</strong> 介紹如何審查 AI 生成程式、檢查差異與測試。</p>
+<p><strong>2. 大綱與主旨：</strong> 自我審查、程式變更、邊界案例、測試與安全問題。</p>
+<p><strong>3. 目的／要解決的問題：</strong> 避免程式能執行就被視為正確。</p>
+<p><strong>4. 與我的關係：</strong> 驗證學習網站的進度保存功能是否真正有效。</p>
+<p><strong>5. 已解決／未解決：</strong> 已有：能透過測試及審查找出部分缺陷。仍有：測試通過也不能證明所有情境安全。</p>
+</details>
+<details class="brand"><summary><h4>Gemini（Google）<small>Why evaluate agents</small></h4></summary>
+<p><a href="https://adk.dev/evaluate/" target="_blank" rel="noopener noreferrer">閱讀官方教材</a></p>
+<p><strong>1. 這個在談些什麼？</strong> 介紹 Google ADK 為何及如何評估代理成果。</p>
+<p><strong>2. 大綱與主旨：</strong> 測試案例、成果及執行軌跡、評估準則。</p>
+<p><strong>3. 目的／要解決的問題：</strong> 驗證不只有最終回答，也含執行過程。</p>
+<p><strong>4. 與我的關係：</strong> 測試資料整理代理是否選對工具。</p>
+<p><strong>5. 已解決／未解決：</strong> 已有：可建立可重複的代理測試。仍有：測試案例不可能涵蓋所有輸入。</p>
+</details>
+</div></details>
+</details>
+<details class="stage"><summary><em>第四階段</em><h2>AI 工具整合</h2></summary>
+<details class="chapter"><summary><em>4.1</em><h3>應用程式介面<small>（API）</small></h3></summary><div class="inside">
+<p class="priority"><strong>優先教材與原因：</strong> Claude — Platform 101：循序漸進的課程；之後用四家 Quickstart 實際發出相同的 API 請求，理解供應商差異。</p>
+<details class="brand"><summary><h4>OpenAI<small>Developer quickstart</small></h4></summary>
+<p><a href="https://developers.openai.com/api/docs/quickstart" target="_blank" rel="noopener noreferrer">閱讀官方教材</a></p>
+<p><strong>1. 這個在談些什麼？</strong> 示範如何使用 OpenAI API 完成第一個模型請求。</p>
+<p><strong>2. 大綱與主旨：</strong> 金鑰、SDK、請求、回應、模型 ID、基本用法。</p>
+<p><strong>3. 目的／要解決的問題：</strong> 讓程式能直接使用模型能力。</p>
+<p><strong>4. 與我的關係：</strong> 替學習網站增加 AI 筆記分析或問答。</p>
+<p><strong>5. 已解決／未解決：</strong> 已有：可呼叫模型及接收結果。仍有：仍需處理金鑰保護、費用及錯誤。</p>
+</details>
+<details class="brand"><summary><h4>Claude（Anthropic）<small>Claude Platform 101</small></h4></summary>
+<p><a href="https://academy.claude.com/courses/claude-platform-101" target="_blank" rel="noopener noreferrer">閱讀官方教材</a></p>
+<p><strong>1. 這個在談些什麼？</strong> 結構化地介紹 Claude 平台及 API 基礎。</p>
+<p><strong>2. 大綱與主旨：</strong> 模型、API 請求、工具整合、應用開發入門。</p>
+<p><strong>3. 目的／要解決的問題：</strong> 建立由聊天工具轉向程式介面的能力。</p>
+<p><strong>4. 與我的關係：</strong> 自行開發 SOP 管理與知識整理應用。</p>
+<p><strong>5. 已解決／未解決：</strong> 已有：提供入門操作及開發路徑。仍有：實際部署需額外工程能力。</p>
+</details>
+<details class="brand"><summary><h4>Grok（xAI）<small>Quickstart</small></h4></summary>
+<p><a href="https://docs.grok.com/developers/quickstart" target="_blank" rel="noopener noreferrer">閱讀官方教材</a></p>
+<p><strong>1. 這個在談些什麼？</strong> 教導如何用 Grok API 發出第一個請求。</p>
+<p><strong>2. 大綱與主旨：</strong> 金鑰、SDK、模型選擇、輸入輸出與 API 相容介面。</p>
+<p><strong>3. 目的／要解決的問題：</strong> 降低連接 Grok 模型的入門門檻。</p>
+<p><strong>4. 與我的關係：</strong> 在一個分析工具中替換不同模型供應商。</p>
+<p><strong>5. 已解決／未解決：</strong> 已有：可透過標準化請求整合。仍有：不同介面的功能仍不完全相容。</p>
+</details>
+<details class="brand"><summary><h4>Gemini（Google）<small>Get started</small></h4></summary>
+<p><a href="https://aistudio.google.com/docs/get-started" target="_blank" rel="noopener noreferrer">閱讀官方教材</a></p>
+<p><strong>1. 這個在談些什麼？</strong> 介紹 Gemini API 的入門整合。</p>
+<p><strong>2. 大綱與主旨：</strong> 金鑰、SDK、模型、請求、回應及工具入門。</p>
+<p><strong>3. 目的／要解決的問題：</strong> 讓應用程式取得 Gemini 模型能力。</p>
+<p><strong>4. 與我的關係：</strong> 整合 Podcast、圖片或文件處理功能。</p>
+<p><strong>5. 已解決／未解決：</strong> 已有：可進行基本模型呼叫。仍有：部署及多模態處理仍需驗證。</p>
+</details>
+</div></details>
+<details class="chapter"><summary><em>4.2</em><h3>工具呼叫<small>（Tool Calling）</small></h3></summary><div class="inside">
+<p class="priority"><strong>優先教材與原因：</strong> OpenAI — Function calling：適合學函式呼叫的一般流程；Grok — Tool calling 補充搜尋與外部工具的實務選擇。</p>
+<details class="brand"><summary><h4>OpenAI<small>Function calling</small></h4></summary>
+<p><a href="https://developers.openai.com/api/docs/guides/function-calling" target="_blank" rel="noopener noreferrer">閱讀官方教材</a></p>
+<p><strong>1. 這個在談些什麼？</strong> 介紹模型如何要求應用程式呼叫自訂工具。</p>
+<p><strong>2. 大綱與主旨：</strong> 工具定義、參數結構、執行結果、回傳模型。</p>
+<p><strong>3. 目的／要解決的問題：</strong> 讓生成式模型取得資料並執行確定性的工作。</p>
+<p><strong>4. 與我的關係：</strong> 讓 AI 呼叫庫存查詢或計算函式。</p>
+<p><strong>5. 已解決／未解決：</strong> 已有：可結合語言與程式工具。仍有：工具選錯或參數錯誤仍需驗證。</p>
+</details>
+<details class="brand"><summary><h4>Claude（Anthropic）<small>Tool use with Claude</small></h4></summary>
+<p><a href="https://platform.claude.com/docs/en/agents-and-tools/tool-use/overview" target="_blank" rel="noopener noreferrer">閱讀官方教材</a></p>
+<p><strong>1. 這個在談些什麼？</strong> 介紹 Claude 工具呼叫及伺服器端和自訂工具差異。</p>
+<p><strong>2. 大綱與主旨：</strong> 工具定義、呼叫、結果、權限、執行位置。</p>
+<p><strong>3. 目的／要解決的問題：</strong> 理解模型何時提出工具請求以及誰執行它。</p>
+<p><strong>4. 與我的關係：</strong> 建立可查庫存、表格及企業資料的 AI 助手。</p>
+<p><strong>5. 已解決／未解決：</strong> 已有：已能標準化工具交互。仍有：仍須管理授權與例外。</p>
+</details>
+<details class="brand"><summary><h4>Grok（xAI）<small>Tool calling</small></h4></summary>
+<p><a href="https://docs.grok.com/build/agents-window/learn/tool-calling" target="_blank" rel="noopener noreferrer">閱讀官方教材</a>；延伸閱讀：<a href="https://docs.grok.com/developers/tools/x-search" target="_blank" rel="noopener noreferrer">X Search</a></p>
+<p><strong>1. 這個在談些什麼？</strong> 以入門課程解釋模型透過工具擴展能力。</p>
+<p><strong>2. 大綱與主旨：</strong> 工具用途、模型選擇、參數、資料取得與執行。</p>
+<p><strong>3. 目的／要解決的問題：</strong> 把語言回答連結至真實外部資訊或操作。</p>
+<p><strong>4. 與我的關係：</strong> 理解為何搜尋 X、程式執行或外部查詢能改善事實性。</p>
+<p><strong>5. 已解決／未解決：</strong> 已有：工具可提供模型原本沒有的資料與行動。仍有：工具結果不一定可靠或正確。</p>
+</details>
+<details class="brand"><summary><h4>Gemini（Google）<small>Function calling</small></h4></summary>
+<p><a href="https://aistudio.google.com/docs/function-calling" target="_blank" rel="noopener noreferrer">閱讀官方教材</a></p>
+<p><strong>1. 這個在談些什麼？</strong> 介紹 Gemini 如何產生函式呼叫並接收回傳結果。</p>
+<p><strong>2. 大綱與主旨：</strong> 函式宣告、模型呼叫、參數、工具結果、串接。</p>
+<p><strong>3. 目的／要解決的問題：</strong> 把模型接入自有 API 或資料庫。</p>
+<p><strong>4. 與我的關係：</strong> 讓學習系統查詢紀錄與標記進度。</p>
+<p><strong>5. 已解決／未解決：</strong> 已有：有結構化工具呼叫方式。仍有：函式本身及模型選擇仍可能出錯。</p>
+</details>
+</div></details>
+<details class="chapter"><summary><em>4.3</em><h3>模型上下文協定<small>（MCP）</small></h3></summary><div class="inside">
+<p class="priority"><strong>優先教材與原因：</strong> Claude — Introduction to Model Context Protocol：Anthropic 的結構化入門最適合先學協定原理，其餘品牌驗證跨平台接法。</p>
+<details class="brand"><summary><h4>OpenAI<small>MCP servers</small></h4></summary>
+<p><a href="https://developers.openai.com/api/docs/guides/tools-connectors-mcp" target="_blank" rel="noopener noreferrer">閱讀官方教材</a></p>
+<p><strong>1. 這個在談些什麼？</strong> 介紹 OpenAI API 如何透過 MCP 使用遠端工具與服務。</p>
+<p><strong>2. 大綱與主旨：</strong> MCP 伺服器、工具、授權、調用與風險。</p>
+<p><strong>3. 目的／要解決的問題：</strong> 不用逐一客製每個外部服務介面。</p>
+<p><strong>4. 與我的關係：</strong> 連接知識管理工具、企業資料或自建服務。</p>
+<p><strong>5. 已解決／未解決：</strong> 已有：可標準化接入支援的服務。仍有：不代表所有資料都可取得或安全。</p>
+</details>
+<details class="brand"><summary><h4>Claude（Anthropic）<small>Introduction to Model Context Protocol</small></h4></summary>
+<p><a href="https://academy.claude.com/courses/introduction-to-model-context-protocol" target="_blank" rel="noopener noreferrer">閱讀官方教材</a></p>
+<p><strong>1. 這個在談些什麼？</strong> 用課程介紹 MCP 及其基礎元件。</p>
+<p><strong>2. 大綱與主旨：</strong> Client、Server、Tools、Resources、Prompts、連接模式。</p>
+<p><strong>3. 目的／要解決的問題：</strong> 建立理解及開發跨平台工具的基礎。</p>
+<p><strong>4. 與我的關係：</strong> 把同一工具給不同 AI 平台使用。</p>
+<p><strong>5. 已解決／未解決：</strong> 已有：已有共用通訊協定。仍有：支援程度、驗證與資安仍有差異。</p>
+</details>
+<details class="brand"><summary><h4>Grok（xAI）<small>Remote MCP</small></h4></summary>
+<p><a href="https://docs.grok.com/developers/tools/remote-mcp" target="_blank" rel="noopener noreferrer">閱讀官方教材</a></p>
+<p><strong>1. 這個在談些什麼？</strong> 介紹 Grok 服務如何連接遠端 MCP 工具。</p>
+<p><strong>2. 大綱與主旨：</strong> 遠端伺服器、工具配置、請求、執行結果。</p>
+<p><strong>3. 目的／要解決的問題：</strong> 以 MCP 擴充 Grok 的工具能力。</p>
+<p><strong>4. 與我的關係：</strong> 驗證自己建置的 MCP 是否能被 Grok 使用。</p>
+<p><strong>5. 已解決／未解決：</strong> 已有：有遠端 MCP 連接方法。仍有：權限、安全及協定相容性仍需檢查。</p>
+</details>
+<details class="brand"><summary><h4>Gemini（Google）<small>Model Context Protocol tools</small></h4></summary>
+<p><a href="https://adk.dev/tools-custom/mcp-tools/" target="_blank" rel="noopener noreferrer">閱讀官方教材</a></p>
+<p><strong>1. 這個在談些什麼？</strong> 介紹 Google ADK 如何接入 MCP 工具。</p>
+<p><strong>2. 大綱與主旨：</strong> MCP 工具組、連接方式、可用工具、代理整合。</p>
+<p><strong>3. 目的／要解決的問題：</strong> 讓自建代理使用標準外部工具。</p>
+<p><strong>4. 與我的關係：</strong> 為企業資料研究工作流加入同一份 MCP 服務。</p>
+<p><strong>5. 已解決／未解決：</strong> 已有：可整合相容工具。仍有：連接與執行穩定性仍需管理。</p>
+</details>
+</div></details>
+<details class="chapter"><summary><em>4.4</em><h3>智慧體技能<small>（Agent Skills）</small></h3></summary><div class="inside">
+<p class="priority"><strong>優先教材與原因：</strong> Claude — Introduction to Agent Skills（原理）；OpenAI — Skills（API 實作，並搭配 Codex Customization）；Grok Build Agent skills 與 Google ADK Skills 用來檢查可攜性。</p>
+<details class="brand"><summary><h4>OpenAI<small>Skills</small></h4></summary>
+<p><a href="https://developers.openai.com/api/docs/guides/tools-skills" target="_blank" rel="noopener noreferrer">閱讀官方教材</a>；延伸閱讀：<a href="https://learn.chatgpt.com/docs/customization/overview" target="_blank" rel="noopener noreferrer">Codex Customization</a></p>
+<p><strong>1. 這個在談些什麼？</strong> 介紹讓代理載入可重複使用的技能。</p>
+<p><strong>2. 大綱與主旨：</strong> 技能內容、檔案、指令、使用環境及工具整合。</p>
+<p><strong>3. 目的／要解決的問題：</strong> 減少每次執行同類工作重複描述流程。</p>
+<p><strong>4. 與我的關係：</strong> 封裝你已有的 SOP 製作規範。</p>
+<p><strong>5. 已解決／未解決：</strong> 已有：可重用專業工作方法。仍有：技能觸發及結果一致性仍需測試。</p>
+</details>
+<details class="brand"><summary><h4>Claude（Anthropic）<small>Introduction to Agent Skills</small></h4></summary>
+<p><a href="https://academy.claude.com/courses/introduction-to-agent-skills" target="_blank" rel="noopener noreferrer">閱讀官方教材</a></p>
+<p><strong>1. 這個在談些什麼？</strong> 使用結構化課程解釋 Agent Skills 概念與做法。</p>
+<p><strong>2. 大綱與主旨：</strong> SKILL.md、描述、指令、參考資料、技能使用。</p>
+<p><strong>3. 目的／要解決的問題：</strong> 讓 AI 在適當任務取得專業操作方法。</p>
+<p><strong>4. 與我的關係：</strong> 把 DQTI 品質檢查與 SOP 流程模組化。</p>
+<p><strong>5. 已解決／未解決：</strong> 已有：能以檔案封裝知識及流程。仍有：各平台支援及載入方式可能不同。</p>
+</details>
+<details class="brand"><summary><h4>Grok（xAI）<small>Agent skills</small></h4></summary>
+<p><a href="https://docs.grok.com/build/agents-window/skills" target="_blank" rel="noopener noreferrer">閱讀官方教材</a></p>
+<p><strong>1. 這個在談些什麼？</strong> 介紹 Grok Build 如何定義及使用技能。</p>
+<p><strong>2. 大綱與主旨：</strong> 技能檔案、描述、載入與專業工作流程。</p>
+<p><strong>3. 目的／要解決的問題：</strong> 將長指令改成可按任務載入的知識。</p>
+<p><strong>4. 與我的關係：</strong> 測試原有 SOP skill 在 Grok Build 的可用性。</p>
+<p><strong>5. 已解決／未解決：</strong> 已有：已提供技能機制。仍有：可攜格式不保證平台功能完全相同。</p>
+</details>
+<details class="brand"><summary><h4>Gemini（Google）<small>Skills for ADK agents</small></h4></summary>
+<p><a href="https://adk.dev/skills/" target="_blank" rel="noopener noreferrer">閱讀官方教材</a></p>
+<p><strong>1. 這個在談些什麼？</strong> 介紹 Google ADK 代理所使用的技能與整合方法。</p>
+<p><strong>2. 大綱與主旨：</strong> 技能定義、載入、工具及代理執行。</p>
+<p><strong>3. 目的／要解決的問題：</strong> 將可重用知識加入程式化代理。</p>
+<p><strong>4. 與我的關係：</strong> 建立能依任務選擇 SOP 或資料分析技能的系統。</p>
+<p><strong>5. 已解決／未解決：</strong> 已有：可封裝與整合技能。仍有：需要測試觸發、權限和資料格式。</p>
+</details>
+</div></details>
+</details>
+<details class="stage"><summary><em>第五階段</em><h2>AI 工作流程</h2></summary>
+<details class="chapter"><summary><em>5.1</em><h3>AI 智慧體<small>（AI Agents）</small></h3></summary><div class="inside">
+<p class="priority"><strong>優先教材與原因：</strong> Claude — Building effective agents：解釋固定工作流程與自主代理的差別，適合作為架構原理；Grok 入門與 ADK 適合實作。</p>
+<details class="brand"><summary><h4>OpenAI<small>Agents SDK quickstart</small></h4></summary>
+<p><a href="https://developers.openai.com/api/docs/guides/agents/quickstart" target="_blank" rel="noopener noreferrer">閱讀官方教材</a></p>
+<p><strong>1. 這個在談些什麼？</strong> 介紹用開發工具建立能完成多步驟任務的代理。</p>
+<p><strong>2. 大綱與主旨：</strong> 模型、指令、工具、執行、結果與測試。</p>
+<p><strong>3. 目的／要解決的問題：</strong> 將多次人工指令改為可程式化工作循環。</p>
+<p><strong>4. 與我的關係：</strong> 建立可查資料、計算及撰寫報告的研究助手。</p>
+<p><strong>5. 已解決／未解決：</strong> 已有：可建立工具驅動代理。仍有：代理未必能自行判斷最佳停止時機。</p>
+</details>
+<details class="brand"><summary><h4>Claude（Anthropic）<small>Building effective agents</small></h4></summary>
+<p><a href="https://www.anthropic.com/research/building-effective-agents" target="_blank" rel="noopener noreferrer">閱讀官方教材</a></p>
+<p><strong>1. 這個在談些什麼？</strong> 區分預定工作流程與自主代理並介紹常見組合模式。</p>
+<p><strong>2. 大綱與主旨：</strong> 串接、路由、平行、協調者、評估改進、代理循環。</p>
+<p><strong>3. 目的／要解決的問題：</strong> 選用符合任務複雜度的最簡單架構。</p>
+<p><strong>4. 與我的關係：</strong> 不必一開始就把 SOP 或研究流程做成複雜代理。</p>
+<p><strong>5. 已解決／未解決：</strong> 已有：有可重用的架構模式。仍有：舊文工具細節已演變，可靠性仍要測試。</p>
+</details>
+<details class="brand"><summary><h4>Grok（xAI）<small>Agents</small></h4></summary>
+<p><a href="https://docs.grok.com/build/agents-window/learn/agents" target="_blank" rel="noopener noreferrer">閱讀官方教材</a></p>
+<p><strong>1. 這個在談些什麼？</strong> 介紹代理如何透過模型及工具循環完成工作。</p>
+<p><strong>2. 大綱與主旨：</strong> 工具呼叫、規劃、執行、環境回饋及自主性。</p>
+<p><strong>3. 目的／要解決的問題：</strong> 理解代理與純聊天生成的本質差異。</p>
+<p><strong>4. 與我的關係：</strong> 理解 Codex 自動讀檔、修改與測試的過程。</p>
+<p><strong>5. 已解決／未解決：</strong> 已有：可進行多步工具工作。仍有：仍須定義任務邊界與人工監督。</p>
+</details>
+<details class="brand"><summary><h4>Gemini（Google）<small>Managed agents quickstart</small></h4></summary>
+<p><a href="https://aistudio.google.com/docs/managed-agents-quickstart" target="_blank" rel="noopener noreferrer">閱讀官方教材</a></p>
+<p><strong>1. 這個在談些什麼？</strong> 教導 Gemini 管理式代理的基礎整合。</p>
+<p><strong>2. 大綱與主旨：</strong> 代理建立、任務執行、環境、工具、結果。</p>
+<p><strong>3. 目的／要解決的問題：</strong> 將多步工作委派給具備執行環境的代理。</p>
+<p><strong>4. 與我的關係：</strong> 實作能自動查找並整理學習資料的代理。</p>
+<p><strong>5. 已解決／未解決：</strong> 已有：可委派多步任務。仍有：長程結果、成本與權限仍需監控。</p>
+</details>
+</div></details>
+<details class="chapter"><summary><em>5.2</em><h3>子智慧體<small>（Subagents）</small></h3></summary><div class="inside">
+<p class="priority"><strong>優先教材與原因：</strong> Claude — Introduction to subagents：適合從角色分工、上下文及委派概念開始；Grok、Codex、ADK 都有實作教材。</p>
+<details class="brand"><summary><h4>OpenAI<small>Customization (Subagents section)</small></h4></summary>
+<p><a href="https://learn.chatgpt.com/docs/customization/overview" target="_blank" rel="noopener noreferrer">閱讀官方教材</a></p>
+<p><strong>1. 這個在談些什麼？</strong> 解釋 Codex 如何將專門工作交給子代理並整合至專案設定。</p>
+<p><strong>2. 大綱與主旨：</strong> 委派、子代理、自訂規則、工具、記憶。</p>
+<p><strong>3. 目的／要解決的問題：</strong> 降低主代理一次處理過多工作的負擔。</p>
+<p><strong>4. 與我的關係：</strong> 將軟體開發分成程式、介面與測試角色。</p>
+<p><strong>5. 已解決／未解決：</strong> 已有：可透過分工提升部分任務效率。仍有：交接、重複工作與衝突仍需控制。</p>
+</details>
+<details class="brand"><summary><h4>Claude（Anthropic）<small>Introduction to subagents</small></h4></summary>
+<p><a href="https://academy.claude.com/courses/introduction-to-subagents" target="_blank" rel="noopener noreferrer">閱讀官方教材</a></p>
+<p><strong>1. 這個在談些什麼？</strong> 介紹子代理如何承擔特定工作及分工。</p>
+<p><strong>2. 大綱與主旨：</strong> 角色、獨立上下文、專門任務、委派與結果整合。</p>
+<p><strong>3. 目的／要解決的問題：</strong> 讓代理聚焦而不讓所有資訊進入主上下文。</p>
+<p><strong>4. 與我的關係：</strong> 將企業分析分為財務、產業、競爭者及查證。</p>
+<p><strong>5. 已解決／未解決：</strong> 已有：已有分工機制。仍有：多代理的結果合併未必更準確。</p>
+</details>
+<details class="brand"><summary><h4>Grok（xAI）<small>Subagents</small></h4></summary>
+<p><a href="https://docs.grok.com/build/agents-window/subagents" target="_blank" rel="noopener noreferrer">閱讀官方教材</a></p>
+<p><strong>1. 這個在談些什麼？</strong> 介紹 Grok Build 的子代理配置與使用方式。</p>
+<p><strong>2. 大綱與主旨：</strong> 角色、指令、子任務與結果回傳。</p>
+<p><strong>3. 目的／要解決的問題：</strong> 讓特定任務可由專門的代理處理。</p>
+<p><strong>4. 與我的關係：</strong> 比較 Codex 與 Grok 的分工、速度及成果。</p>
+<p><strong>5. 已解決／未解決：</strong> 已有：可配置子代理。仍有：仍需要協調各角色範圍及輸出。</p>
+</details>
+<details class="brand"><summary><h4>Gemini（Google）<small>Agent team</small></h4></summary>
+<p><a href="https://adk.dev/tutorials/agent-team/" target="_blank" rel="noopener noreferrer">閱讀官方教材</a></p>
+<p><strong>1. 這個在談些什麼？</strong> 示範透過 Google ADK 建立多角色代理團隊。</p>
+<p><strong>2. 大綱與主旨：</strong> 代理角色、分派、工具、協作及測試。</p>
+<p><strong>3. 目的／要解決的問題：</strong> 將子任務分配給具有適切能力的代理。</p>
+<p><strong>4. 與我的關係：</strong> 建立可重複使用的企業研究角色。</p>
+<p><strong>5. 已解決／未解決：</strong> 已有：能程式化分工與協作。仍有：任務重疊及路由錯誤仍存在。</p>
+</details>
+</div></details>
+<details class="chapter"><summary><em>5.3</em><h3>記憶機制<small>（Memory）</small></h3></summary><div class="inside">
+<p class="priority"><strong>優先教材與原因：</strong> Google ADK — Memory：把儲存、檢索與會話概念轉化成程式架構；OpenAI 的跨工作階段記憶更貼近你現在的 Codex 問題。</p>
+<details class="brand"><summary><h4>OpenAI<small>Reuse memory and history across sessions</small></h4></summary>
+<p><a href="https://developers.openai.com/api/docs/guides/agents-api/sessions/memory-and-history" target="_blank" rel="noopener noreferrer">閱讀官方教材</a></p>
+<p><strong>1. 這個在談些什麼？</strong> 介紹在代理工作階段間重用記憶與歷史。</p>
+<p><strong>2. 大綱與主旨：</strong> 歷史、記憶、跨工作階段、資訊重用。</p>
+<p><strong>3. 目的／要解決的問題：</strong> 減少重啟時重複提供背景資訊。</p>
+<p><strong>4. 與我的關係：</strong> 避免每次開新對話都重新解釋 SOP 專案。</p>
+<p><strong>5. 已解決／未解決：</strong> 已有：可保存及跨階段重用資訊。仍有：仍可能檢索不完整或保存錯誤資訊。</p>
+</details>
+<details class="brand"><summary><h4>Claude（Anthropic）<small>Memory tool</small></h4></summary>
+<p><a href="https://platform.claude.com/docs/en/agents-and-tools/tool-use/memory-tool" target="_blank" rel="noopener noreferrer">閱讀官方教材</a></p>
+<p><strong>1. 這個在談些什麼？</strong> 介紹 Claude 如何透過記憶工具儲存並取得持久資訊。</p>
+<p><strong>2. 大綱與主旨：</strong> 記憶讀寫、工具操作、使用規則、跨上下文保存。</p>
+<p><strong>3. 目的／要解決的問題：</strong> 讓重要資訊可超越目前的上下文容量。</p>
+<p><strong>4. 與我的關係：</strong> 把專案決策、偏好與異常處理紀錄持久化。</p>
+<p><strong>5. 已解決／未解決：</strong> 已有：可透過外部記憶保存資料。仍有：需要設定更新、清理及權限。</p>
+</details>
+<details class="brand"><summary><h4>Grok（xAI）<small>Collections</small></h4></summary>
+<p><a href="https://docs.grok.com/developers/files/collections" target="_blank" rel="noopener noreferrer">閱讀官方教材</a></p>
+<p><strong>1. 這個在談些什麼？</strong> 相關教材：介紹 Grok 的資料集合，可保存及供檢索的外部資料；不是完整個人記憶課程。</p>
+<p><strong>2. 大綱與主旨：</strong> 資料集合、文件、檢索、關聯資訊。</p>
+<p><strong>3. 目的／要解決的問題：</strong> 讓代理取得不必每輪手動貼上的專案知識。</p>
+<p><strong>4. 與我的關係：</strong> 把 SOP 規格或研究資料作為可搜尋的專案資料庫。</p>
+<p><strong>5. 已解決／未解決：</strong> 已有：能保存及檢索文件。仍有：目標記憶、偏好更新與對話延續仍需設計。</p>
+</details>
+<details class="brand"><summary><h4>Gemini（Google）<small>Memory</small></h4></summary>
+<p><a href="https://adk.dev/sessions/memory/" target="_blank" rel="noopener noreferrer">閱讀官方教材</a></p>
+<p><strong>1. 這個在談些什麼？</strong> 介紹 ADK 代理如何儲存並檢索長期記憶。</p>
+<p><strong>2. 大綱與主旨：</strong> 記憶服務、儲存、檢索、與 Sessions 的差異。</p>
+<p><strong>3. 目的／要解決的問題：</strong> 讓歷史資訊可以跨會話使用。</p>
+<p><strong>4. 與我的關係：</strong> 設計有持續學習紀錄的 AI 系統。</p>
+<p><strong>5. 已解決／未解決：</strong> 已有：提供持久保存及檢索機制。仍有：記憶正確性與更新策略仍需管理。</p>
+</details>
+</div></details>
+<details class="chapter"><summary><em>5.4</em><h3>自動化<small>（Automation）</small></h3></summary><div class="inside">
+<p class="priority"><strong>優先教材與原因：</strong> OpenAI — Scheduled automations：最貼近你希望 AI 定期完成工作與持續追蹤的需求；Grok Hooks 則補充事件驅動自動化。</p>
+<details class="brand"><summary><h4>OpenAI<small>Scheduled automations</small></h4></summary>
+<p><a href="https://developers.openai.com/api/docs/guides/agents-api/sessions/automations" target="_blank" rel="noopener noreferrer">閱讀官方教材</a></p>
+<p><strong>1. 這個在談些什麼？</strong> 介紹代理工作階段的排程自動化。</p>
+<p><strong>2. 大綱與主旨：</strong> 排程、觸發、設定、代理任務與結果。</p>
+<p><strong>3. 目的／要解決的問題：</strong> 減少週期性工作的人工作業。</p>
+<p><strong>4. 與我的關係：</strong> 定期整理模型更新、研究新聞及專案進度。</p>
+<p><strong>5. 已解決／未解決：</strong> 已有：可自動觸發明確任務。仍有：外部權限、失敗與額度限制仍可能影響執行。</p>
+</details>
+<details class="brand"><summary><h4>Claude（Anthropic）<small>Claude Code overview (scheduled tasks)</small></h4></summary>
+<p><a href="https://code.claude.com/docs/en/overview" target="_blank" rel="noopener noreferrer">閱讀官方教材</a></p>
+<p><strong>1. 這個在談些什麼？</strong> 概述 Claude Code，包含定期執行開發工作的方法。</p>
+<p><strong>2. 大綱與主旨：</strong> 排程、程式碼 review、CI 分析、觸發方式；需參閱詳細產品設定。</p>
+<p><strong>3. 目的／要解決的問題：</strong> 讓重複開發工作可按時間或事件開始。</p>
+<p><strong>4. 與我的關係：</strong> 定期驗證學習網站的功能及文件。</p>
+<p><strong>5. 已解決／未解決：</strong> 已有：支援某些排程與開發事件。仍有：無法保證所有長程任務不中斷。</p>
+</details>
+<details class="brand"><summary><h4>Grok（xAI）<small>Hooks</small></h4></summary>
+<p><a href="https://docs.grok.com/build/agents-window/hooks" target="_blank" rel="noopener noreferrer">閱讀官方教材</a></p>
+<p><strong>1. 這個在談些什麼？</strong> 介紹 Grok Build 以 Hooks 在代理事件時執行自訂邏輯。</p>
+<p><strong>2. 大綱與主旨：</strong> 事件、Hook 設定、指令執行、驗證或安全限制。</p>
+<p><strong>3. 目的／要解決的問題：</strong> 將指定檢查整合進代理工作流程。</p>
+<p><strong>4. 與我的關係：</strong> 將 SOP 檢查或程式碼格式驗證變成事件觸發。</p>
+<p><strong>5. 已解決／未解決：</strong> 已有：能自動執行明確事件的操作。仍有：定時排程及失敗重試需另行確認或設計。</p>
+</details>
+<details class="brand"><summary><h4>Gemini（Google）<small>Ambient Agents</small></h4></summary>
+<p><a href="https://adk.dev/runtime/ambient-agents/" target="_blank" rel="noopener noreferrer">閱讀官方教材</a></p>
+<p><strong>1. 這個在談些什麼？</strong> 介紹 ADK 代理在背景及事件驅動的工作方式。</p>
+<p><strong>2. 大綱與主旨：</strong> 事件觸發、執行環境、工作階段、背景工作。</p>
+<p><strong>3. 目的／要解決的問題：</strong> 讓代理不必等每次使用者主動發問。</p>
+<p><strong>4. 與我的關係：</strong> 實作自動更新學習資料的工作流程。</p>
+<p><strong>5. 已解決／未解決：</strong> 已有：提供背景代理運作方式。仍有：長程任務的成本、監控與例外仍需管理。</p>
+</details>
+</div></details>
+<details class="chapter"><summary><em>5.5</em><h3>AI 專案管理<small>（AI Project Management）</small></h3></summary><div class="inside">
+<p class="priority"><strong>優先教材與原因：</strong> OpenAI — Projects in ChatGPT：最貼近你現在的對話、檔案、指令分散問題；Grok Build Projects 提供另一種工作空間比較。</p>
+<details class="brand"><summary><h4>OpenAI<small>Projects in ChatGPT</small></h4></summary>
+<p><a href="https://help.openai.com/en/articles/10169521-projects-in-chatgpt" target="_blank" rel="noopener noreferrer">閱讀官方教材</a></p>
+<p><strong>1. 這個在談些什麼？</strong> 介紹如何管理長期工作所需的聊天、檔案及專案指令。</p>
+<p><strong>2. 大綱與主旨：</strong> 專案建立、聊天、檔案、記憶及權限。</p>
+<p><strong>3. 目的／要解決的問題：</strong> 集中長期任務的背景與成果。</p>
+<p><strong>4. 與我的關係：</strong> 整理饅頭 SOP、企業分析與學習專案。</p>
+<p><strong>5. 已解決／未解決：</strong> 已有：可建立持續性專案工作區。仍有：Git 版本、跨平台檔案仍需另外管理。</p>
+</details>
+<details class="brand"><summary><h4>Claude（Anthropic）<small>What are projects?</small></h4></summary>
+<p><a href="https://support.claude.com/en/articles/9517075-what-are-projects?view=Schedule" target="_blank" rel="noopener noreferrer">閱讀官方教材</a></p>
+<p><strong>1. 這個在談些什麼？</strong> 介紹 Claude 專案及其聊天、知識資料與上下文。</p>
+<p><strong>2. 大綱與主旨：</strong> 獨立工作區、專案資料、專案對話及設定。</p>
+<p><strong>3. 目的／要解決的問題：</strong> 讓相關任務集中並共享背景。</p>
+<p><strong>4. 與我的關係：</strong> 比較 Claude Projects 能否滿足 SOP 持續製作。</p>
+<p><strong>5. 已解決／未解決：</strong> 已有：可集中管理工作內容。仍有：跨專案同步和版本追蹤仍需規則。</p>
+</details>
+<details class="brand"><summary><h4>Grok（xAI）<small>Projects</small></h4></summary>
+<p><a href="https://docs.grok.com/build/agents-window/agent/projects" target="_blank" rel="noopener noreferrer">閱讀官方教材</a></p>
+<p><strong>1. 這個在談些什麼？</strong> 介紹 Grok Build 的 Projects 與雲端協調代理如何管理較大型開發工作。</p>
+<p><strong>2. 大綱與主旨：</strong> 協調者、平行分工、跨專案資訊、持續進度與適用方案。</p>
+<p><strong>3. 目的／要解決的問題：</strong> 維持程式開發任務與資源的關聯。</p>
+<p><strong>4. 與我的關係：</strong> 比較不同 AI 開發環境對本機專案的整理方式。</p>
+<p><strong>5. 已解決／未解決：</strong> 已有：能建立專案範圍及管理工作。仍有：不等於跨平台統一管理；功能及可用性受方案限制。</p>
+</details>
+<details class="brand"><summary><h4>Gemini（Google）<small>Agents CLI</small></h4></summary>
+<p><a href="https://adk.dev/get-started/agents-cli/" target="_blank" rel="noopener noreferrer">閱讀官方教材</a></p>
+<p><strong>1. 這個在談些什麼？</strong> 相關開發教材：以 CLI 建立、測試及部署代理專案。</p>
+<p><strong>2. 大綱與主旨：</strong> 專案初始化、開發、評估、部署；偏程式專案。</p>
+<p><strong>3. 目的／要解決的問題：</strong> 將代理工作成果放在可維護的程式專案。</p>
+<p><strong>4. 與我的關係：</strong> 學習專案結構及版本控制如何延伸到代理開發。</p>
+<p><strong>5. 已解決／未解決：</strong> 已有：可以建立具結構的代理程式。仍有：不等於 Gemini 聊天的 Projects 功能。</p>
+</details>
+</div></details>
+<details class="chapter"><summary><em>5.6</em><h3>智慧體指令管理<small>（Agent Instructions）</small></h3></summary><div class="inside">
+<p class="priority"><strong>優先教材與原因：</strong> OpenAI — Customization 與 Grok — Customizing agents：同時展示持久規則和按需技能的不同責任，適合你的 AGENTS.md 與 SOP skill。</p>
+<details class="brand"><summary><h4>OpenAI<small>Customization (AGENTS.md section)</small></h4></summary>
+<p><a href="https://learn.chatgpt.com/docs/customization/overview" target="_blank" rel="noopener noreferrer">閱讀官方教材</a></p>
+<p><strong>1. 這個在談些什麼？</strong> 說明 Codex 的持久專案指令及其與技能、記憶的關係。</p>
+<p><strong>2. 大綱與主旨：</strong> AGENTS.md、專案規則、目錄範圍、技能與工具。</p>
+<p><strong>3. 目的／要解決的問題：</strong> 讓跨會話工作維持相同規範。</p>
+<p><strong>4. 與我的關係：</strong> 將 SOP 和網站開發規格存入適當專案。</p>
+<p><strong>5. 已解決／未解決：</strong> 已有：可讓代理載入持久指令。仍有：指令衝突與遵循程度仍需測試。</p>
+</details>
+<details class="brand"><summary><h4>Claude（Anthropic）<small>How Claude Code works</small></h4></summary>
+<p><a href="https://code.claude.com/docs/en/how-claude-code-works" target="_blank" rel="noopener noreferrer">閱讀官方教材</a></p>
+<p><strong>1. 這個在談些什麼？</strong> 介紹 Claude Code 如何讀取專案及持久指令。</p>
+<p><strong>2. 大綱與主旨：</strong> 工作目錄、CLAUDE.md、工具、程式資源與代理行為。</p>
+<p><strong>3. 目的／要解決的問題：</strong> 讓每次開發新會話取得專案規則。</p>
+<p><strong>4. 與我的關係：</strong> 比較 Claude Code 與 Codex 指令檔的適用範圍。</p>
+<p><strong>5. 已解決／未解決：</strong> 已有：可保存及載入專案指令。仍有：仍需維護規則及避免互相衝突。</p>
+</details>
+<details class="brand"><summary><h4>Grok（xAI）<small>Customizing agents</small></h4></summary>
+<p><a href="https://docs.grok.com/build/agents-window/learn/customizing-agents" target="_blank" rel="noopener noreferrer">閱讀官方教材</a></p>
+<p><strong>1. 這個在談些什麼？</strong> 區分應始終載入的 Rules 與按需使用的 Skills。</p>
+<p><strong>2. 大綱與主旨：</strong> Rules、Skills、靜態上下文、專業知識與指令管理。</p>
+<p><strong>3. 目的／要解決的問題：</strong> 避免把所有指令堆進一次對話。</p>
+<p><strong>4. 與我的關係：</strong> 判斷 SOP 規範應放全域規則、專案指令或 skill。</p>
+<p><strong>5. 已解決／未解決：</strong> 已有：可分層保存長期工作規範。仍有：適切觸發及跨平台可攜性仍需驗證。</p>
+</details>
+<details class="brand"><summary><h4>Gemini（Google）<small>Agent Config</small></h4></summary>
+<p><a href="https://adk.dev/agents/config/" target="_blank" rel="noopener noreferrer">閱讀官方教材</a></p>
+<p><strong>1. 這個在談些什麼？</strong> 介紹 ADK 使用具結構的代理配置。</p>
+<p><strong>2. 大綱與主旨：</strong> 模型、指令、工具、代理組態與開發方式。</p>
+<p><strong>3. 目的／要解決的問題：</strong> 讓代理配置可追蹤、重現與維護。</p>
+<p><strong>4. 與我的關係：</strong> 將企業分析角色的指令放入可版本控管設定。</p>
+<p><strong>5. 已解決／未解決：</strong> 已有：可以程式化或設定化管理代理。仍有：配置本身無法保證指令遵循。</p>
+</details>
+</div></details>
+</details>
+<details class="stage"><summary><em>第六階段</em><h2>AI 系統設計</h2></summary>
+<details class="chapter"><summary><em>6.1</em><h3>多智慧體系統<small>（Multi-Agent Systems）</small></h3></summary><div class="inside">
+<p class="priority"><strong>優先教材與原因：</strong> Claude — Multi-agent research system：具有真實系統的設計取捨；Google ADK Collaborative workflows 與 Grok Multi-agent 提供可實作比較。</p>
+<details class="brand"><summary><h4>OpenAI<small>Multi-agent</small></h4></summary>
+<p><a href="https://developers.openai.com/api/docs/guides/agents-api/multi-agent" target="_blank" rel="noopener noreferrer">閱讀官方教材</a></p>
+<p><strong>1. 這個在談些什麼？</strong> 介紹如何在 OpenAI API 中以多個代理分工。</p>
+<p><strong>2. 大綱與主旨：</strong> 多角色、工作委派、協調、工具與結果整合。</p>
+<p><strong>3. 目的／要解決的問題：</strong> 讓複雜工作能依專業職責分配。</p>
+<p><strong>4. 與我的關係：</strong> 設計企業分析及查證的多角色工作系統。</p>
+<p><strong>5. 已解決／未解決：</strong> 已有：可實現代理間協作。仍有：協調開銷、資訊衰減及錯誤傳遞仍存在。</p>
+</details>
+<details class="brand"><summary><h4>Claude（Anthropic）<small>How we built our multi-agent research system</small></h4></summary>
+<p><a href="https://www.anthropic.com/research/multi-agent-research-system" target="_blank" rel="noopener noreferrer">閱讀官方教材</a></p>
+<p><strong>1. 這個在談些什麼？</strong> 說明 Anthropic 研究代理如何用協調者與多個工作代理進行研究。</p>
+<p><strong>2. 大綱與主旨：</strong> 研究分工、平行搜尋、上下文、引用品質、評估與成本。</p>
+<p><strong>3. 目的／要解決的問題：</strong> 理解多代理何時帶來收益及其限制。</p>
+<p><strong>4. 與我的關係：</strong> 將薪資研究論文蒐集與證據整理拆成不同代理。</p>
+<p><strong>5. 已解決／未解決：</strong> 已有：案例顯示多代理可提升適合的研究任務能力。仍有：不適合所有工作且消耗更多資源。</p>
+</details>
+<details class="brand"><summary><h4>Grok（xAI）<small>Multi-agent</small></h4></summary>
+<p><a href="https://docs.grok.com/developers/model-capabilities/text/multi-agent" target="_blank" rel="noopener noreferrer">閱讀官方教材</a></p>
+<p><strong>1. 這個在談些什麼？</strong> 介紹 Grok API 的多代理模式及工作配置。</p>
+<p><strong>2. 大綱與主旨：</strong> Realtime Multi-agent Research、並行搜尋、分析、綜合與引文；目前文件標示 beta。</p>
+<p><strong>3. 目的／要解決的問題：</strong> 處理值得分工或協同的複雜任務。</p>
+<p><strong>4. 與我的關係：</strong> 測試多代理是否比單代理更有效地完成企業比較。</p>
+<p><strong>5. 已解決／未解決：</strong> 已有：提供多代理介面或模式。仍有：協作成本及引文準確度需評估，beta 介面可能變更。</p>
+</details>
+<details class="brand"><summary><h4>Gemini（Google）<small>Collaborative workflows</small></h4></summary>
+<p><a href="https://adk.dev/workflows/collaboration/" target="_blank" rel="noopener noreferrer">閱讀官方教材</a></p>
+<p><strong>1. 這個在談些什麼？</strong> 介紹用 ADK 組織多代理協作工作流程。</p>
+<p><strong>2. 大綱與主旨：</strong> 協作角色、路由、工作分配、狀態與流程。</p>
+<p><strong>3. 目的／要解決的問題：</strong> 建構角色分工明確的系統。</p>
+<p><strong>4. 與我的關係：</strong> 實作資料搜集、分析及品質審查的合作流程。</p>
+<p><strong>5. 已解決／未解決：</strong> 已有：提供可程式化協作機制。仍有：仍可能發生角色衝突與錯誤傳播。</p>
+</details>
+</div></details>
+<details class="chapter"><summary><em>6.2</em><h3>人機團隊<small>（Human-Agent Teams）</small></h3></summary><div class="inside">
+<p class="priority"><strong>優先教材與原因：</strong> Claude — Building effective human-agent teams：人機責任與協作最直接；ADK Human input、Grok Working with agents 補充操作層面。</p>
+<details class="brand"><summary><h4>OpenAI<small>Guardrails and human review</small></h4></summary>
+<p><a href="https://developers.openai.com/api/docs/guides/agents/guardrails-approvals" target="_blank" rel="noopener noreferrer">閱讀官方教材</a></p>
+<p><strong>1. 這個在談些什麼？</strong> 介紹如何透過自動檢查及人工批准控制代理行動。</p>
+<p><strong>2. 大綱與主旨：</strong> 輸入／輸出／工具護欄、人工審核、敏感行動暫停與復原。</p>
+<p><strong>3. 目的／要解決的問題：</strong> 在涉及外部系統或重要結果時保留人類的決策權。</p>
+<p><strong>4. 與我的關係：</strong> 在發布、刪除或更新正式文件前保留你的審核權。</p>
+<p><strong>5. 已解決／未解決：</strong> 已有：能設置行動審查和護欄。仍有：無法把責任完全交給模型或自動審查。</p>
+</details>
+<details class="brand"><summary><h4>Claude（Anthropic）<small>Building effective human-agent teams</small></h4></summary>
+<p><a href="https://academy.claude.com/courses/building-effective-human-agent-teams" target="_blank" rel="noopener noreferrer">閱讀官方教材</a></p>
+<p><strong>1. 這個在談些什麼？</strong> 介紹人與代理形成有效工作團隊的觀念。</p>
+<p><strong>2. 大綱與主旨：</strong> 共同目標、角色、人機責任、協作及監督。</p>
+<p><strong>3. 目的／要解決的問題：</strong> 讓代理融入人的工作，而非只獨立執行。</p>
+<p><strong>4. 與我的關係：</strong> 把 AI 定位為研究助理、文件編輯及程式開發者。</p>
+<p><strong>5. 已解決／未解決：</strong> 已有：提供協作框架。仍有：責任歸屬、信任與治理仍需釐清。</p>
+</details>
+<details class="brand"><summary><h4>Grok（xAI）<small>Working with agents</small></h4></summary>
+<p><a href="https://docs.grok.com/build/agents-window/learn/working-with-agents" target="_blank" rel="noopener noreferrer">閱讀官方教材</a></p>
+<p><strong>1. 這個在談些什麼？</strong> 相關教材：以程式開發為例說明人類如何指導、檢查和調整代理。</p>
+<p><strong>2. 大綱與主旨：</strong> Harness、具體需求、工具權限、計畫、回饋。</p>
+<p><strong>3. 目的／要解決的問題：</strong> 在自主開發中保留人的判斷及干預。</p>
+<p><strong>4. 與我的關係：</strong> 建立你與 Codex／Grok 的共同開發規則。</p>
+<p><strong>5. 已解決／未解決：</strong> 已有：可改善人機互動及需求釐清。仍有：不是通用組織治理完整課程。</p>
+</details>
+<details class="brand"><summary><h4>Gemini（Google）<small>Human input</small></h4></summary>
+<p><a href="https://adk.dev/graphs/human-input/" target="_blank" rel="noopener noreferrer">閱讀官方教材</a></p>
+<p><strong>1. 這個在談些什麼？</strong> 介紹在代理圖形工作流中加入人類輸入。</p>
+<p><strong>2. 大綱與主旨：</strong> 人類確認、暫停、回饋、接續執行。</p>
+<p><strong>3. 目的／要解決的問題：</strong> 避免代理在需要授權或判斷時自行決定。</p>
+<p><strong>4. 與我的關係：</strong> SOP 發布、資料修訂或重要判斷保留人工審查。</p>
+<p><strong>5. 已解決／未解決：</strong> 已有：可以設置流程中的人工介入點。仍有：人類反應時間及判斷品質仍是限制。</p>
+</details>
+</div></details>
+<details class="chapter"><summary><em>6.3</em><h3>評估機制<small>（Evals）</small></h3></summary><div class="inside">
+<p class="priority"><strong>優先教材與原因：</strong> OpenAI — Evaluation best practices：設計代表性測試與可比較指標；Claude 的成功標準與 ADK 的代理評估補充。Grok 程式測試文章是較窄的應用教材。</p>
+<details class="brand"><summary><h4>OpenAI<small>Evaluation best practices</small></h4></summary>
+<p><a href="https://developers.openai.com/api/docs/guides/evaluation-best-practices" target="_blank" rel="noopener noreferrer">閱讀官方教材</a></p>
+<p><strong>1. 這個在談些什麼？</strong> 介紹設計具代表性的模型評估與回歸測試。</p>
+<p><strong>2. 大綱與主旨：</strong> 成功標準、資料集、評分方式、持續評估、基準線。</p>
+<p><strong>3. 目的／要解決的問題：</strong> 用可重複測量確認改動是否真的改善。</p>
+<p><strong>4. 與我的關係：</strong> 建立不同模型的 SOP 品質及翻譯測試集。</p>
+<p><strong>5. 已解決／未解決：</strong> 已有：可量化及追蹤品質變化。仍有：評分規則本身可能偏誤。</p>
+</details>
+<details class="brand"><summary><h4>Claude（Anthropic）<small>Define success criteria and build evaluations</small></h4></summary>
+<p><a href="https://platform.claude.com/docs/en/test-and-evaluate/develop-tests" target="_blank" rel="noopener noreferrer">閱讀官方教材</a></p>
+<p><strong>1. 這個在談些什麼？</strong> 介紹如何先定義成功標準再建立任務測試。</p>
+<p><strong>2. 大綱與主旨：</strong> 具體可衡量標準、真實用例、評估資料、評分。</p>
+<p><strong>3. 目的／要解決的問題：</strong> 將模糊的好答案轉換為可測量條件。</p>
+<p><strong>4. 與我的關係：</strong> 把 DQTI 的特徵轉為可抽樣驗證的指標。</p>
+<p><strong>5. 已解決／未解決：</strong> 已有：可建立任務導向評估。仍有：無法確保所有真實情況被測試覆蓋。</p>
+</details>
+<details class="brand"><summary><h4>Grok（xAI）<small>Reviewing and testing code</small></h4></summary>
+<p><a href="https://docs.grok.com/build/agents-window/learn/reviewing-testing" target="_blank" rel="noopener noreferrer">閱讀官方教材</a></p>
+<p><strong>1. 這個在談些什麼？</strong> 相關教材：示範程式碼審查及測試來驗收代理工作；非完整的通用 LLM Evals 指南。</p>
+<p><strong>2. 大綱與主旨：</strong> 程式差異、邊界案例、測試、審查及改善。</p>
+<p><strong>3. 目的／要解決的問題：</strong> 建立實際功能成功與失敗的檢查。</p>
+<p><strong>4. 與我的關係：</strong> 對 Codex 網站設定進度保存及重新載入測試。</p>
+<p><strong>5. 已解決／未解決：</strong> 已有：可用程式測試建立特定任務的驗收基準。仍有：一般文字品質及評分者一致性仍需另行設計。</p>
+</details>
+<details class="brand"><summary><h4>Gemini（Google）<small>Why evaluate agents</small></h4></summary>
+<p><a href="https://adk.dev/evaluate/" target="_blank" rel="noopener noreferrer">閱讀官方教材</a></p>
+<p><strong>1. 這個在談些什麼？</strong> 介紹評估代理執行及成果的方法。</p>
+<p><strong>2. 大綱與主旨：</strong> 評估資料、執行軌跡、準則、重複測試。</p>
+<p><strong>3. 目的／要解決的問題：</strong> 衡量代理是否採取正確步驟及產出。</p>
+<p><strong>4. 與我的關係：</strong> 評估企業研究流程是否取得原始資料並引用。</p>
+<p><strong>5. 已解決／未解決：</strong> 已有：支援流程及成果評估。仍有：評估指標不一定等於真正使用者價值。</p>
+</details>
+</div></details>
+<details class="chapter"><summary><em>6.4</em><h3>可靠性<small>（Reliability）</small></h3></summary><div class="inside">
+<p class="priority"><strong>優先教材與原因：</strong> Google ADK — Retries and timeouts ＋ OpenAI — Errors and recovery：可直接學失敗處理；必須同時設計重試防重複與人工審核。</p>
+<details class="brand"><summary><h4>OpenAI<small>Errors and recovery</small></h4></summary>
+<p><a href="https://developers.openai.com/api/docs/guides/agents-api/errors" target="_blank" rel="noopener noreferrer">閱讀官方教材</a></p>
+<p><strong>1. 這個在談些什麼？</strong> 介紹代理工作階段中的錯誤與恢復處理。</p>
+<p><strong>2. 大綱與主旨：</strong> 錯誤狀態、重試、復原、執行結果與監控。</p>
+<p><strong>3. 目的／要解決的問題：</strong> 減少服務中斷或錯誤造成的工作損失。</p>
+<p><strong>4. 與我的關係：</strong> 讓你的學習與研究工具在掉線後保持進度。</p>
+<p><strong>5. 已解決／未解決：</strong> 已有：有錯誤偵測及復原手段。仍有：有些失敗不可逆，重試不一定安全。</p>
+</details>
+<details class="brand"><summary><h4>Claude（Anthropic）<small>Review and monitor sessions</small></h4></summary>
+<p><a href="https://platform.claude.com/docs/en/managed-agents/secure-deployment-monitoring" target="_blank" rel="noopener noreferrer">閱讀官方教材</a></p>
+<p><strong>1. 這個在談些什麼？</strong> 介紹如何審查和監控 Claude 代理工作階段。</p>
+<p><strong>2. 大綱與主旨：</strong> 部署控制、工作階段審查、監控及安全。</p>
+<p><strong>3. 目的／要解決的問題：</strong> 在代理執行中發現異常並管理風險。</p>
+<p><strong>4. 與我的關係：</strong> 替自動化研究及文件處理訂定檢查機制。</p>
+<p><strong>5. 已解決／未解決：</strong> 已有：可監控與審查執行情況。仍有：不能保證每次代理輸出完全可靠。</p>
+</details>
+<details class="brand"><summary><h4>Grok（xAI）<small>Rate limits</small></h4></summary>
+<p><a href="https://docs.grok.com/developers/rate-limits" target="_blank" rel="noopener noreferrer">閱讀官方教材</a></p>
+<p><strong>1. 這個在談些什麼？</strong> 相關教材：介紹 Grok API 的速率限制與使用約束。</p>
+<p><strong>2. 大綱與主旨：</strong> 請求限制、用量、服務容量與錯誤處理。</p>
+<p><strong>3. 目的／要解決的問題：</strong> 避免因請求過量造成服務失敗。</p>
+<p><strong>4. 與我的關係：</strong> 開發批次轉錄或研究程式時限制並行量。</p>
+<p><strong>5. 已解決／未解決：</strong> 已有：可依限制管理請求量。仍有：模型錯誤、狀態恢復及冪等設計須額外處理。</p>
+</details>
+<details class="brand"><summary><h4>Gemini（Google）<small>Retries and timeouts</small></h4></summary>
+<p><a href="https://adk.dev/graphs/retry/" target="_blank" rel="noopener noreferrer">閱讀官方教材</a></p>
+<p><strong>1. 這個在談些什麼？</strong> 介紹 ADK 工作流程中的重試與逾時機制。</p>
+<p><strong>2. 大綱與主旨：</strong> 重試規則、逾時、失敗路徑、流程控制。</p>
+<p><strong>3. 目的／要解決的問題：</strong> 防止工作因暫時性錯誤無限等待或立即中斷。</p>
+<p><strong>4. 與我的關係：</strong> 替資料蒐集及外部 API 增加復原流程。</p>
+<p><strong>5. 已解決／未解決：</strong> 已有：能處理部分暫時性失敗。仍有：不可重複的操作需防止副作用重複。</p>
+</details>
+</div></details>
+<details class="chapter"><summary><em>6.5</em><h3>成本最佳化<small>（Cost Optimization）</small></h3></summary><div class="inside">
+<p class="priority"><strong>優先教材與原因：</strong> OpenAI — Cost optimization：提供通用成本策略；Grok Prompt caching 適合深入快取路由；Claude、Gemini 練習相同資料反覆使用。</p>
+<details class="brand"><summary><h4>OpenAI<small>Cost optimization</small></h4></summary>
+<p><a href="https://developers.openai.com/api/docs/guides/cost-optimization" target="_blank" rel="noopener noreferrer">閱讀官方教材</a></p>
+<p><strong>1. 這個在談些什麼？</strong> 介紹降低模型工作成本的多種方法。</p>
+<p><strong>2. 大綱與主旨：</strong> 模型選擇、減少詞元、快取、批次及評估。</p>
+<p><strong>3. 目的／要解決的問題：</strong> 以較低成本達到既定品質。</p>
+<p><strong>4. 與我的關係：</strong> 計算自動研究及文件處理的每件成果成本。</p>
+<p><strong>5. 已解決／未解決：</strong> 已有：有多種可衡量的成本槓桿。仍有：品質與成本平衡仍需實測。</p>
+</details>
+<details class="brand"><summary><h4>Claude（Anthropic）<small>Prompt caching</small></h4></summary>
+<p><a href="https://platform.claude.com/docs/en/build-with-claude/prompt-caching" target="_blank" rel="noopener noreferrer">閱讀官方教材</a></p>
+<p><strong>1. 這個在談些什麼？</strong> 介紹重用提示前綴以節省重複上下文成本。</p>
+<p><strong>2. 大綱與主旨：</strong> 快取命中、前綴、重複指令、價格、失效條件。</p>
+<p><strong>3. 目的／要解決的問題：</strong> 降低重複輸入長資料的成本。</p>
+<p><strong>4. 與我的關係：</strong> 重複使用 SOP 規範或企業研究資料。</p>
+<p><strong>5. 已解決／未解決：</strong> 已有：可減少部分重複輸入用量費用。仍有：快取未命中或改變提示仍需付費。</p>
+</details>
+<details class="brand"><summary><h4>Grok（xAI）<small>Prompt caching</small></h4></summary>
+<p><a href="https://docs.grok.com/developers/advanced-api-usage/prompt-caching" target="_blank" rel="noopener noreferrer">閱讀官方教材</a></p>
+<p><strong>1. 這個在談些什麼？</strong> 介紹 Grok 提示詞快取及命中管理。</p>
+<p><strong>2. 大綱與主旨：</strong> 前綴重用、快取鍵或路由、命中率、使用與定價。</p>
+<p><strong>3. 目的／要解決的問題：</strong> 避免多輪代理重送相同資料產生完整費用。</p>
+<p><strong>4. 與我的關係：</strong> 優化大量網路搜尋後持續分析的工作。</p>
+<p><strong>5. 已解決／未解決：</strong> 已有：可降低符合條件的重複輸入成本。仍有：快取命中仍依請求結構及服務條件。</p>
+</details>
+<details class="brand"><summary><h4>Gemini（Google）<small>Context caching</small></h4></summary>
+<p><a href="https://aistudio.google.com/docs/caching" target="_blank" rel="noopener noreferrer">閱讀官方教材</a></p>
+<p><strong>1. 這個在談些什麼？</strong> 介紹 Gemini 的上下文快取及重複使用資料。</p>
+<p><strong>2. 大綱與主旨：</strong> 快取方式、資料期限、模型與成本限制。</p>
+<p><strong>3. 目的／要解決的問題：</strong> 消除部分多次提供同份大型資料的浪費。</p>
+<p><strong>4. 與我的關係：</strong> 讀同一本原文書反覆提問時避免重複處理。</p>
+<p><strong>5. 已解決／未解決：</strong> 已有：可重用部分已快取資料。仍有：仍需考慮保存費用及命中條件。</p>
+</details>
+</div></details>
+<details class="chapter"><summary><em>6.6</em><h3>延遲最佳化<small>（Latency Optimization）</small></h3></summary><div class="inside">
+<p class="priority"><strong>優先教材與原因：</strong> OpenAI — Latency optimization：完整說明降低整體延遲的方法；Grok Streaming 與 Gemini Streaming 比較即時顯示和真正完成時間。</p>
+<details class="brand"><summary><h4>OpenAI<small>Latency optimization</small></h4></summary>
+<p><a href="https://developers.openai.com/api/docs/guides/latency-optimization" target="_blank" rel="noopener noreferrer">閱讀官方教材</a></p>
+<p><strong>1. 這個在談些什麼？</strong> 介紹從模型、生成及工作流程縮短服務延遲。</p>
+<p><strong>2. 大綱與主旨：</strong> 模型速度、輸出長度、請求數、並行、串流與快取。</p>
+<p><strong>3. 目的／要解決的問題：</strong> 降低從收到任務到產出成果的等待時間。</p>
+<p><strong>4. 與我的關係：</strong> 改善自動資料查詢和學習網站的反應速度。</p>
+<p><strong>5. 已解決／未解決：</strong> 已有：提供多類優化手段。仍有：複雜推理和外部工具仍影響耗時。</p>
+</details>
+<details class="brand"><summary><h4>Claude（Anthropic）<small>Fast mode</small></h4></summary>
+<p><a href="https://platform.claude.com/docs/en/build-with-claude/fast-mode" target="_blank" rel="noopener noreferrer">閱讀官方教材</a></p>
+<p><strong>1. 這個在談些什麼？</strong> 介紹 Claude 支援的快速模式及其使用條件。</p>
+<p><strong>2. 大綱與主旨：</strong> 生成速度、支援模型、費用及模式切換。</p>
+<p><strong>3. 目的／要解決的問題：</strong> 在延遲敏感的工作中更快提供輸出。</p>
+<p><strong>4. 與我的關係：</strong> 對日常短任務與重要長程任務採不同速度策略。</p>
+<p><strong>5. 已解決／未解決：</strong> 已有：可加快支援情境中的生成。仍有：更快模式不一定較便宜或縮短工具等待。</p>
+</details>
+<details class="brand"><summary><h4>Grok（xAI）<small>Streaming</small></h4></summary>
+<p><a href="https://docs.grok.com/developers/model-capabilities/text/streaming" target="_blank" rel="noopener noreferrer">閱讀官方教材</a></p>
+<p><strong>1. 這個在談些什麼？</strong> 介紹如何逐步取得 Grok 的生成內容。</p>
+<p><strong>2. 大綱與主旨：</strong> 串流回應、事件、增量輸出、用戶體驗。</p>
+<p><strong>3. 目的／要解決的問題：</strong> 讓使用者在完整回答完成前看到部分結果。</p>
+<p><strong>4. 與我的關係：</strong> 讓你的 AI 研究或筆記介面盡早顯示文字。</p>
+<p><strong>5. 已解決／未解決：</strong> 已有：可降低感知等待時間。仍有：不一定縮短任務完整運行時間。</p>
+</details>
+<details class="brand"><summary><h4>Gemini（Google）<small>Streaming</small></h4></summary>
+<p><a href="https://aistudio.google.com/docs/streaming" target="_blank" rel="noopener noreferrer">閱讀官方教材</a></p>
+<p><strong>1. 這個在談些什麼？</strong> 介紹 Gemini 的串流回應方式。</p>
+<p><strong>2. 大綱與主旨：</strong> 增量輸出、事件處理、SDK、結果組裝。</p>
+<p><strong>3. 目的／要解決的問題：</strong> 改善長生成過程的互動反應。</p>
+<p><strong>4. 與我的關係：</strong> 開發網站上 AI 資料整理的即時回饋。</p>
+<p><strong>5. 已解決／未解決：</strong> 已有：可逐步呈現生成內容。仍有：完整推理與工具執行時間仍受工作負擔限制。</p>
+</details>
+</div></details>
+</details>
+<details class="stage end"><summary><h2>建議的學習執行方法</h2></summary>
+<p>每個章節先讀主教材、用一句話寫核心概念，再讀其他品牌提供的對照教材；將差異記錄成「共同原理／品牌特有做法／適用工作／限制」。最後用同一個實際任務測試，而不是憑模型公告判斷。若教材只是相關應用指南，不必將其當成完整主題課程。</p>
+</details>
+</details></main><script>
+document.querySelector('nav').hidden=false;
+function setOpen(value){document.querySelectorAll('#root details').forEach(d=>d.open=value)}
+document.querySelector('#expand').onclick=()=>setOpen(true);
+document.querySelector('#closeAll').onclick=()=>setOpen(false);
+</script></html>
